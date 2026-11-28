@@ -1,7 +1,7 @@
 {
   "category": "tag_manager",
   "description": "Tag management systems — container scripts that load other trackers",
-  "stats": { "cookies": 10, "domains": 36, "companies": 27 },
+  "stats": { "cookies": 10, "domains": 43, "companies": 30 },
   "cookies": {
     "_dc_gtm_*": {"company":"Google","service":"Google Tag Manager","category":"tag_manager","description":"Throttles request rate for Google Tag Manager container loading","consent_burden":"contested","pattern":true,"lifetime":"1 minute","docs_url":"https://developers.google.com/tag-platform/tag-manager/web"},
     "_zaius_*": {"company":"Optimizely (Zaius)","service":"Zaius CDP","category":"tag_manager","description":"Zaius/Optimizely Data Platform cookie for B2C customer data collection and tag management","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.optimizely.com/legal/privacy-policy/"},
@@ -15,6 +15,7 @@
     "utag_main_*": {"company":"Tealium","service":"Tealium iQ","category":"tag_manager","description":"Extended Tealium session data used for tag firing conditions and visitor stitching","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://docs.tealium.com/platforms/javascript/cookie-definitions/"}
   },
   "domains": {
+    "adobedtm.com": {"company":"Adobe","service":"Adobe Experience Platform Tags","category":"tag_manager","consent_burden":"contested","docs_url":"https://experienceleague.adobe.com/en/docs/experience-platform/tags/publish/hosts/managed-by-adobe-host","note":"Parent of assets.adobedtm.com, the documented CDN for Adobe-managed tag library builds. Consent burden depends on the tags deployed."},
     "api.lytics.io": {"company":"Lytics","service":"Lytics API","category":"tag_manager","consent_burden":"required","docs_url":"https://www.lytics.com/privacy/"},
     "assets.adobedtm.com": {"company":"Adobe","service":"Adobe Launch (DTM)","category":"tag_manager","consent_burden":"contested","docs_url":"https://experienceleague.adobe.com/docs/experience-platform/tags/home.html"},
     "cdn.actioniq.com": {"company":"ActionIQ","service":"ActionIQ CDP Tag","category":"tag_manager","consent_burden":"required","docs_url":"https://www.actioniq.com/privacy-policy/"},
@@ -47,9 +48,15 @@
     "launchpad-wrapper.privacymanager.io": {"company":"LiveRamp","service":"LaunchPad","category":"tag_manager","consent_burden":"required","docs_url":"https://docs.liveramp.com/privacy-manager/en/migrate-to-version-2-of-ats-js.html"},
     "matomo.cloud": {"company":"Matomo","service":"Matomo Tag Manager","category":"tag_manager","consent_burden":"minimal","docs_url":"https://matomo.org/docs/tag-manager/"},
     "nexus.ensighten.com": {"company":"Ensighten","service":"Ensighten Nexus","category":"tag_manager","consent_burden":"contested","docs_url":"https://www.ensighten.com/privacy-policy/"},
+    "stape.io": {"company":"Stape","service":"Stape Server GTM Hosting","category":"tag_manager","consent_burden":"required","docs_url":"https://stape.io/helpdesk/documentation/add-custom-domain-in-stape","note":"Stape documents tenant tagging URLs such as wapdsrl.ca.stape.io. Existing API and CDN host records retain their own metadata; configured containers determine which events are forwarded."},
+    "stape.net": {"company":"Stape","service":"Stape Server GTM Hosting","category":"tag_manager","consent_burden":"required","docs_url":"https://stape.io/helpdesk/documentation/add-custom-domain-in-stape","note":"Stape-provided domain for hosted server-side tagging containers. The vendor documents tenant URLs such as abcdefgh.euf.stape.net; the hostname alone does not identify which tags execute."},
+    "tagcommander.com": {"company":"Commanders Act","service":"Commanders Act TagCommander","category":"tag_manager","consent_burden":"contested","docs_url":"https://doc.commandersact.com/developers/content-security-policy","note":"The vendor documents this domain family for TMS scripts, containers and supporting services. Consent burden depends on the deployed tags and consent configuration."},
+    "taggrs.io": {"company":"TAGGRS","service":"TAGGRS Server-side Tagging","category":"tag_manager","consent_burden":"required","note":"TAGGRS documents managed subdomains and custom-domain hosting for server-side tracking containers. Actual data collection and destinations depend on the container configuration.","docs_url":"https://taggrs.io/docs/server-side-tracking/setup/subdomain"},
     "tagmanager.google.com": {"company":"Google","service":"Google Tag Manager","category":"tag_manager","consent_burden":"contested","docs_url":"https://developers.google.com/tag-platform/tag-manager"},
     "tags.tiqcdn.com": {"company":"Tealium","service":"Tealium iQ","category":"tag_manager","consent_burden":"contested","docs_url":"https://docs.tealium.com/platforms/javascript/"},
+    "tealiumiq.com": {"company":"Tealium","service":"Tealium EventStream data collection","category":"tag_manager","consent_burden":"required","docs_url":"https://docs.tealium.com/tag-management/administration/first-party-domains/about/","note":"Tealium documents collect.tealiumiq.com as the server-side EventStream data collection endpoint. This is distinct from the tags.tiqcdn.com tag-library CDN."},
     "tracklution.com": {"company":"Tracklution","service":"Tracklution server-side tagging","category":"tag_manager","consent_burden":"minimal","docs_url":"https://tracklution.com/privacy-and-security/","note":"Template and hosting service for Google Tag Manager setups, focused on server-side tagging, first-party cookies and conversion APIs. The templates themselves are configuration, and the service is documented together with a tag management consent model."},
+    "travyk.nl": {"company":"Travyk","service":"Travyk Tag Proxy","category":"tag_manager","consent_burden":"contested","note":"The agency's own site loads a Google Tag Manager proxy from data.travyk.nl, consistent with its server-side tagging service. This establishes that deployed proxy, not a shared domain used by every client or proof that any particular downstream tag fired.","docs_url":"https://travyk.nl/diensten/server-side-tagging/"},
     "www.googletagmanager.com": {"company":"Google","service":"Google Tag Manager","category":"tag_manager","consent_burden":"contested","note":"Container script host; consent burden depends on tags loaded inside the container","docs_url":"https://developers.google.com/tag-platform/tag-manager"}
   }
 }

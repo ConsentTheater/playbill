@@ -25,8 +25,17 @@ it.each([
   expect(matchDomain(db, hostname + '.attacker.example')).toBeNull();
 });
 
+it.each(['ConstructorioID_client_id', 'ConstructorioID_session_id'])(
+  'identifies documented cookie-backed Constructor storage: %s', (name) => {
+    const match = matchCookie(db, name);
+    expect(match).toMatchObject({ company: 'Constructor', category: 'analytics' });
+    expect(match?.docs_url).toBe('https://docs.constructor.com/docs/integrating-with-constructor-retrieving-results-integration-approaches-backend-integration-options');
+    expect(match?.lifetime).toBeUndefined();
+  }
+);
+
 it.each([
-  'gtm_id', 'ConstructorioID_session', 'ConstructorioID_session_id',
+  'gtm_id', 'ConstructorioID_session',
   'yt-remote-device-id', 'cmp_cv_list', 'ccsid', 'nui'
 ])('does not publish unproved or storage-only cookie %s', (name) => {
   expect(Object.hasOwn(db.cookies, name)).toBe(false);
@@ -36,6 +45,6 @@ it('does not publish wildcard keys, extension IDs or customer distributions as d
   for (const hostname of [
     '*.akstat.io', '*.edge.sdk.awswaf.com', '*.px-cloud.net',
     'jfoanacamkbfibjbidbmeobmnndfgpca', 'jysk.my.salesforce-scrt.com',
-    'mba.firebaseio.com', 'prod-glitr-config.azconfig.io'
+    'mba.firebaseio.com', 'prod-glitr-config.azconfig.io', 'umami.is/api'
   ]) expect(Object.hasOwn(db.domains, hostname)).toBe(false);
 });
