@@ -1,7 +1,7 @@
 {
   "category": "social",
   "description": "Social media embeds, sharing widgets, social login, social plugins",
-  "stats": { "cookies": 73, "domains": 271, "companies": 146 },
+  "stats": { "cookies": 73, "domains": 273, "companies": 148 },
   "cookies": {
     "APISID": {"company":"Google","service":"Google Accounts","category":"social","description":"Google API session identifier for authenticating YouTube embeds and Google integrations","consent_burden":"contested","lifetime":"2 years","docs_url":"https://policies.google.com/technologies/cookies"},
     "GPS": {"company":"Google","service":"YouTube","category":"social","description":"YouTube GPS cookie for recording geolocation data on mobile devices viewing embedded videos","consent_burden":"required","lifetime":"30 minutes","docs_url":"https://policies.google.com/technologies/cookies"},
@@ -110,6 +110,7 @@
     "bsky.app": {"company":"Bluesky","service":"Bluesky Social","category":"social","consent_burden":"minimal","docs_url":"https://bsky.social/about/support/privacy-policy"},
     "buttondown.email": {"company":"Buttondown","service":"Buttondown Newsletter","category":"social","consent_burden":"minimal","docs_url":"https://buttondown.email/legal/privacy"},
     "c.disquscdn.com": {"company":"Disqus","service":"Disqus","category":"social","consent_burden":"required","docs_url":"https://help.disqus.com/en/articles/1717155-use-of-cookies"},
+    "cackle.me": {"company":"Cackle","service":"Cackle Comments and Reviews Widgets","category":"social","consent_burden":"contested","note":"Delivers embedded comments and review widgets with configurable authentication providers. The widget API loads cackle.me/widget.js; loading it does not establish a posted comment or completed social authorization.","docs_url":"https://cackle.me/help/widget-api"},
     "calendar.google.com/calendar/embed": {"company":"Google","service":"Google Calendar Embed","category":"social","consent_burden":"contested","docs_url":"https://policies.google.com/privacy"},
     "calendly.com/embed": {"company":"Calendly","service":"Calendly Scheduling Embed","category":"social","consent_burden":"contested","docs_url":"https://calendly.com/privacy"},
     "castro.fm": {"company":"Castro","service":"Castro Podcast App","category":"social","consent_burden":"minimal","docs_url":"https://castro.fm/privacy"},
@@ -266,6 +267,7 @@
     "t1.kakaocdn.net": {"company":"Kakao","service":"Kakao SDK","category":"social","consent_burden":"contested","docs_url":"https://www.kakaocorp.com/page/responsible/detail/privacy"},
     "taeggie.com": {"company":"Taeggie Oy","service":"Taeggie Social Feeds","category":"social","consent_burden":"contested","note":"The vendor documents JavaScript embeds at core.taeggie.com/embed and iframe embeds at taeggie.com/embed. Its privacy policy distinguishes feed viewers from account users and notes that social networks may serve media directly. A match does not establish social authorization, interaction with a post or absence of third-party cookies.","docs_url":"https://core.taeggie.com/en/docs"},
     "taggbox.com": {"company":"Taggbox","service":"Taggbox Social Feed Widgets","category":"social","consent_burden":"contested","note":"The supplier's WordPress plugin embeds widget.taggbox.com/embed-lite.min.js for social and review galleries. Widget-code delivery does not establish authentication to a social network, post interaction or a purchase.","docs_url":"https://taggbox.com/support/how-to-embed-widget-on-html-website/"},
+    "talkjs.com": {"company":"TalkJS","service":"TalkJS Embedded Chat","category":"social","consent_burden":"contested","note":"Delivers in-application chat interfaces through the TalkJS JavaScript SDK. The Classic SDK guide loads cdn.talkjs.com/talk.js, creates a user session and mounts a chatbox or inbox; loading the library does not establish a sent message.","docs_url":"https://talkjs.com/docs/UI_Components/JavaScript/Classic/"},
     "tally.so": {"company":"Tally","service":"Tally Form Embed","category":"social","consent_burden":"minimal","docs_url":"https://tally.so/privacy-policy"},
     "telegram.org": {"company":"Telegram","service":"Telegram Widget","category":"social","consent_burden":"contested","docs_url":"https://telegram.org/privacy"},
     "tenor.com": {"company":"Google (Tenor)","service":"Tenor GIF Platform","category":"social","consent_burden":"contested","docs_url":"https://policies.google.com/privacy"},
