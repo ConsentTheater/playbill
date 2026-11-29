@@ -1,7 +1,7 @@
 {
   "category": "session_recording",
   "description": "Heatmaps, session replays, screen recording, click tracking, scroll tracking",
-  "stats": { "cookies": 75, "domains": 107, "companies": 59 },
+  "stats": { "cookies": 75, "domains": 108, "companies": 59 },
   "cookies": {
     "ANONCHK": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Indicates whether MUID is transferred to ANID, used for advertising purposes by Microsoft","consent_burden":"contested","lifetime":"10 minutes","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "CLID": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Identifies the first time Clarity saw this user on any site using Clarity","consent_burden":"contested","lifetime":"1 year","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
@@ -144,6 +144,7 @@
     "cdn.webmaxy.co": {"company":"WebMaxy","service":"WebMaxy Session Recording","category":"session_recording","consent_burden":"required","note":"All-in-one analytics with session recording, heatmaps, and funnel analysis — captures complete user journeys and behavioral patterns","docs_url":"https://www.webmaxy.co/privacy-policy"},
     "cdn.whatfix.com": {"company":"Whatfix","service":"Whatfix Digital Adoption","category":"session_recording","consent_burden":"required","note":"Digital adoption platform with session recording — captures user interactions for product adoption analytics and guided tours","docs_url":"https://whatfix.com/privacy-policy/"},
     "cdn.zipy.ai": {"company":"Zipy","service":"Zipy Session Replay","category":"session_recording","consent_burden":"required","note":"Session replay and error tracking — records complete user sessions including DOM snapshots, network requests, and console logs. Captures everything a developer would see.","docs_url":"https://www.zipy.ai/privacy-policy"},
+    "cdnflow.co": {"company":"Reactflow","service":"Reactflow session replay","category":"session_recording","consent_burden":"required","note":"Delivers the Reactflow recorder for session replay and heatmaps. A domain match identifies recorder delivery, not whether a particular session was recorded.","docs_url":"https://reactflow.com/privacy"},
     "clarity.ms": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","consent_burden":"contested","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "d10lpsik1i8c69.cloudfront.net": {"company":"Lucky Orange","service":"Lucky Orange","category":"session_recording","consent_burden":"contested","docs_url":"https://www.luckyorange.com/privacy.php"},
     "eu.posthog.com": {"company":"PostHog","service":"PostHog EU Cloud","category":"session_recording","consent_burden":"contested","docs_url":"https://posthog.com/privacy"},

@@ -1,7 +1,7 @@
 {
   "category": "security",
   "description": "Bot detection, CAPTCHA, CSRF protection, fraud prevention, DDoS mitigation",
-  "stats": { "cookies": 112, "domains": 76, "companies": 78 },
+  "stats": { "cookies": 112, "domains": 77, "companies": 78 },
   "cookies": {
     ".AspNetCore.Antiforgery.": {"company":"Microsoft","service":"Microsoft","category":"security","consent_burden":"minimal","description":"Anti-forgery cookie is a security mechanism to defend against cross-site request forgery (CSRF) attacks.","lifetime":"Session","docs_url":"","pattern":true},
     ".Nop.Antiforgery": {"company":"nopCommerce","service":"nopCommerce","category":"security","consent_burden":"minimal","docs_url":"https://github.com/nopSolutions/nopCommerce/issues/6165","description":"nopCommerce anti-forgery token protecting form posts"},
@@ -176,6 +176,7 @@
     "mtcaptcha.com": {"company":"MTCaptcha","service":"MTCaptcha","category":"security","consent_burden":"minimal","note":"GDPR-compliant CAPTCHA with EU-only data processing","docs_url":"https://www.mtcaptcha.com/privacy-policy"},
     "newassets.hcaptcha.com": {"company":"hCaptcha","service":"hCaptcha","category":"security","consent_burden":"minimal","docs_url":"https://www.hcaptcha.com/privacy"},
     "nofraud.com": {"company":"Wyllo","service":"NoFraud Device JavaScript","category":"security","consent_burden":"contested","note":"The vendor requires an account-specific script at services.nofraud.com to collect device, operating-system, browser and IP information and associate it with transactions. The current NoFraud site redirects to Wyllo. A request does not establish a fraud verdict or successful transaction.","docs_url":"https://developers.nofraud.com/device-javascript"},
+    "okta.com": {"company":"Okta","service":"Okta Authentication","category":"security","consent_burden":"contested","note":"Provides Okta organization authentication and OAuth/OIDC endpoints used by the Auth JS integration. An SDK or organization-domain request does not establish a completed login or issued tokens.","docs_url":"https://developer.okta.com/docs/guides/auth-js/main/"},
     "perimeterx.net": {"company":"HUMAN Security","service":"HUMAN PerimeterX Bot Defense","category":"security","consent_burden":"contested","note":"HUMAN lists client.perimeterx.net and application-specific sapi- and collector- hosts for client delivery and enforcer services. The guide distinguishes server-side risk/activity requests from client resources; a host match is not proof of advertising tracking or a particular bot verdict.","docs_url":"https://docs.humansecurity.com/applications/about-enforcers"},
     "prosopo.io": {"company":"Prosopo","service":"Prosopo CAPTCHA","category":"security","consent_burden":"minimal","note":"Web3-based CAPTCHA alternative using proof-of-work; privacy-first design","docs_url":"https://prosopo.io/privacy/"},
     "px-cloud.net": {"company":"HUMAN Security","service":"HUMAN Bot Defender","category":"security","consent_burden":"minimal","note":"Parent for HUMAN collector and CAPTCHA backup hosts; matches service subdomains by suffix.","docs_url":"https://docs.humansecurity.com/applications/generic-cdn-first-party-config.mdx"},
