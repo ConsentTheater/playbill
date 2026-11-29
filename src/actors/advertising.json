@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1092, "domains": 1840, "companies": 1267 },
+  "stats": { "cookies": 1092, "domains": 1841, "companies": 1268 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "33x_*": {"company":"33Across","service":"33Across","category":"advertising","description":"33Across attention-based advertising identifier for viewability targeting","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.33across.com/privacy-policy/"},
@@ -2800,6 +2800,7 @@
     "tradedoubler.com": {"company":"TradeDoubler","service":"TradeDoubler Affiliate Network","category":"advertising","consent_burden":"required","note":"European affiliate network — tracks affiliate conversions and click-through attribution","docs_url":"https://www.tradedoubler.com/en/privacy-policy/"},
     "tradelab.com": {"company":"TradeLab","service":"TradeLab Programmatic","category":"advertising","consent_burden":"required","docs_url":"https://tradelab.com/en/privacy-policy/"},
     "traffic.megaphone.fm": {"company":"Spotify/Megaphone","service":"Megaphone Podcast Ads","category":"advertising","consent_burden":"required","docs_url":"https://www.megaphone.fm/privacy-policy"},
+    "traffichaus.com": {"company":"TrafficHaus","service":"TrafficHaus Advertising","category":"advertising","consent_burden":"required_strict","note":"TrafficHaus documents syndication.traffichaus.com advertising endpoints and returns adserve URLs inside iframe-ad markup for publisher rendering.","docs_url":"https://admin.traffichaus.com/api.php"},
     "trafficjunky.net": {"company":"TrafficJunky","service":"TrafficJunky Advertising and Conversion Measurement","category":"advertising","consent_burden":"required","note":"The vendor's FAQ documents ads.trafficjunky.net/tj_ads_pt as a conversion-measurement pixel with transaction-related parameters. Existing pix-ht.trafficjunky.net metadata remains authoritative. A resource request alone does not establish a completed purchase or cross-site profile.","docs_url":"https://www.trafficjunky.com/resources/faq"},
     "trc.taboola.com": {"company":"Taboola","service":"Taboola Tracking","category":"advertising","consent_burden":"required_strict","docs_url":"https://www.taboola.com/policies/privacy-policy"},
     "trd.tradedoubler.com": {"company":"TradeDoubler","service":"TradeDoubler","category":"advertising","consent_burden":"required_strict","docs_url":"https://www.tradedoubler.com/en/privacy-policy/"},

@@ -1,7 +1,7 @@
 {
   "category": "social",
   "description": "Social media embeds, sharing widgets, social login, social plugins",
-  "stats": { "cookies": 73, "domains": 273, "companies": 148 },
+  "stats": { "cookies": 73, "domains": 274, "companies": 149 },
   "cookies": {
     "APISID": {"company":"Google","service":"Google Accounts","category":"social","description":"Google API session identifier for authenticating YouTube embeds and Google integrations","consent_burden":"contested","lifetime":"2 years","docs_url":"https://policies.google.com/technologies/cookies"},
     "GPS": {"company":"Google","service":"YouTube","category":"social","description":"YouTube GPS cookie for recording geolocation data on mobile devices viewing embedded videos","consent_burden":"required","lifetime":"30 minutes","docs_url":"https://policies.google.com/technologies/cookies"},
@@ -181,6 +181,7 @@
     "kick.com": {"company":"Kick","service":"Kick Streaming Platform","category":"social","consent_burden":"required","docs_url":"https://kick.com/privacy-policy"},
     "launcher.spot.im": {"company":"OpenWeb","service":"OpenWeb Comments","category":"social","consent_burden":"required","docs_url":"https://www.openweb.com/legal-and-privacy/privacy/"},
     "letterboxd.com/film": {"company":"Letterboxd","service":"Letterboxd Film Embed","category":"social","consent_burden":"minimal","docs_url":"https://letterboxd.com/privacy/"},
+    "likebtn.com": {"company":"LikeBtn","service":"LikeBtn Voting Widget","category":"social","consent_burden":"contested","note":"Adds like/dislike voting controls to pages and loads the widget from w.likebtn.com/js/w/widget.js.","docs_url":"https://likebtn.com/en/"},
     "line.me": {"company":"LINE","service":"LINE Login","category":"social","consent_burden":"contested","docs_url":"https://developers.line.biz/en/docs/line-login/"},
     "linear.app/embed": {"company":"Linear","service":"Linear Issue Embed","category":"social","consent_burden":"minimal","docs_url":"https://linear.app/privacy"},
     "livejournal.com": {"company":"LiveJournal (SUP Media)","service":"LiveJournal","category":"social","consent_burden":"required","note":"Russian-owned blogging platform — user data subject to Russian data retention laws","docs_url":"https://www.livejournal.com/legal/privacy"},

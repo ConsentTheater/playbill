@@ -1,7 +1,7 @@
 {
   "category": "marketing",
   "description": "Email marketing, SMS, push notifications, CRM tracking, marketing automation, lead capture",
-  "stats": { "cookies": 517, "domains": 673, "companies": 510 },
+  "stats": { "cookies": 517, "domains": 674, "companies": 510 },
   "cookies": {
     "6suuid": {"company":"6sense","service":"6sense WebTag","category":"marketing","consent_burden":"required","description":"Third-party unique visitor identifier managed by the 6sense WebTag.","lifetime":"2 years 12 hours","note":"The vendor distinguishes this identifier from website-specific first-party visitor and session cookies. No named-person identity is inferred from the cookie alone.","docs_url":"https://support.6sense.com/docs/6sense-cookies-and-browser-storage"},
     "A": {"company":"Google","service":"Google","category":"marketing","consent_burden":"required","description":"Google uses this cookies to make advertising more engaging to users and more valuable to publishers and advertisers","lifetime":"17 days","docs_url":"https://business.safety.google/privacy/"},
@@ -1025,6 +1025,7 @@
     "pages.mailchimp.com": {"company":"Mailchimp (Intuit)","service":"Mailchimp Landing Pages","category":"marketing","consent_burden":"required","note":"Mailchimp landing pages with embedded tracking for subscriber attribution","docs_url":"https://mailchimp.com/legal/cookies/"},
     "pardot.com": {"company":"Salesforce","service":"Pardot","category":"marketing","consent_burden":"required","docs_url":"https://help.salesforce.com/s/articleView?id=sf.pardot_basics_cookies.htm"},
     "pi.pardot.com": {"company":"Salesforce","service":"Pardot","category":"marketing","consent_burden":"required","docs_url":"https://help.salesforce.com/s/articleView?id=sf.pardot_basics_cookies.htm"},
+    "pinpoll.com": {"company":"Pinpoll","service":"Pinpoll SDK and Audiences","category":"marketing","consent_burden":"required","note":"Delivers the Pinpoll SDK and supports audience assignment and event recording for visitors. The SDK guide describes these profiling and measurement capabilities separately from displaying polls.","docs_url":"https://tools.pinpoll.com/sdk/v1/"},
     "pinterest.com": {"company":"Pinterest","service":"Pinterest","category":"marketing","consent_burden":"required","docs_url":"https://policy.pinterest.com/en/privacy-policy"},
     "pixel.apollo.io": {"company":"Apollo.io","service":"Apollo Email Tracking","category":"marketing","consent_burden":"required_strict","note":"Sales intelligence platform — tracks email opens and engagement, combined with its massive B2B contact database to build detailed profiles of email recipients","docs_url":"https://www.apollo.io/privacy-policy"},
     "pixel.hunter.io": {"company":"Hunter.io","service":"Hunter Email Tracking","category":"marketing","consent_burden":"required_strict","note":"Email finder and tracking — first scrapes the web to find email addresses, then enables tracked email campaigns to those harvested addresses without consent","docs_url":"https://hunter.io/privacy-policy"},
