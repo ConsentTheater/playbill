@@ -710,7 +710,7 @@
     "stargate.finance": {"company":"LayerZero (Stargate)","service":"Stargate Bridge","category":"data_leak","consent_burden":"required","docs_url":"https://stargate.finance/privacy-policy"},
     "static.cloudflareinsights.com": {"company":"Cloudflare","service":"Cloudflare Web Analytics","category":"data_leak","consent_burden":"contested","note":"Cloudflare Web Analytics beacon script — leaks visitor IP and page view data to Cloudflare","docs_url":"https://www.cloudflare.com/web-analytics/"},
     "static.crates.io": {"company":"Rust Foundation","service":"crates.io CDN","category":"data_leak","consent_burden":"minimal","docs_url":"https://foundation.rust-lang.org/policies/privacy-policy/"},
-    "static.getclicky.com": {"company":"Roxr Software","service":"Clicky Analytics CDN","category":"data_leak","consent_burden":"contested","docs_url":"https://clicky.com/terms/privacy"},
+    "static.getclicky.com": {"company":"Clicky","service":"Clicky Analytics CDN","category":"data_leak","consent_burden":"contested","docs_url":"https://clicky.com/terms/privacy"},
     "static.panoramio.com": {"company":"Google","service":"Google Panoramio CDN","category":"data_leak","consent_burden":"minimal","docs_url":"https://policies.google.com/privacy"},
     "static.parastorage.com": {"company":"Wix","service":"Wix Static Assets","category":"data_leak","consent_burden":"contested","note":"Wix static asset CDN — all Wix-hosted sites load assets from this domain, leaking visitor IP to Wix for every page load","docs_url":"https://www.wix.com/about/privacy"},
     "static.squarespace.com": {"company":"Squarespace","service":"Squarespace Static CDN","category":"data_leak","consent_burden":"contested","docs_url":"https://www.squarespace.com/privacy"},
