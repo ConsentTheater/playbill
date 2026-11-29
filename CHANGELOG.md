@@ -7,6 +7,49 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-11-29
+
+### Highlights
+
+The catalogue now contains **11,247 entries** (4,351 cookies + 6,896 domains)
+across 3,491 unique companies. Compared with v0.10.0, this release adds 82
+cookie signatures and 351 domains, removes one exact cookie key and one
+URL-shaped domain key, and grows by 431 entries overall.
+
+### Added
+
+- Consent-state coverage for AdOpt, AppConsent, DataGrail, OneTrust,
+  Usercentrics and WP Consent API, plus new CMP delivery domains.
+- Cookie signatures for Constructor, RTB House, Keycloak, AWS routing,
+  security and browser monitoring.
+- Domain coverage for chat, mapping, payments, booking, video and social
+  widgets, including Woosmap, MapTiler, Talkdesk, Unzer, Zenchef, TradingView
+  and FeedSpring.
+- Analytics, campaign and monitoring hosts for Airbrake, AppDynamics, Braze,
+  Netcore, Optimove, AnyTrack, Request Metrics and web-push services.
+- Domain signatures observed on Estonian and Icelandic websites, including
+  shared CDN and embedded-service hosts, from contributor research.
+
+### Fixed
+
+- Replaced the exact `AWSALBAPP-0` cookie entry with the documented
+  `AWSALBAPP-*` application-stickiness family, including its purpose and expiry.
+- Removed `umami.is/api` from the hostname catalogue: it contains a URL path,
+  not a hostname.
+- Aligned the `static.getclicky.com` company label with the existing Clicky
+  records.
+
+### Changed
+
+- Package metadata names Alex Zappa as the author. The public API, matcher
+  implementation and Node.js requirement are unchanged.
+
+### Acknowledgements
+
+Thanks to **Pasi R.** ([@PasiRuo](https://codeberg.org/PasiRuo)) for the researched
+cookie and domain additions and the follow-up source and descendant-matching
+checks.
+
 ## [0.10.0] — 2026-10-26
 
 ### Highlights
@@ -679,7 +722,8 @@ returns whatever shape your UI expects.
 
 - Initial public release.
 
-[Unreleased]: https://codeberg.org/ConsentTheater/playbill/compare/v0.10.0...HEAD
+[Unreleased]: https://codeberg.org/ConsentTheater/playbill/compare/v0.11.0...HEAD
+[0.11.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.11.0
 [0.10.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.10.0
 [0.9.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.9.0
 [0.8.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.8.0
