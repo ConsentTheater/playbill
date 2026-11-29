@@ -7,7 +7,50 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.10.0] — 2026-10-26
+## [0.11.0] - 2026-11-29
+
+### Highlights
+
+The catalogue now contains **11,247 entries** (4,351 cookies + 6,896 domains)
+across 3,491 unique companies. Compared with v0.10.0, this release adds 82
+cookie signatures and 351 domains, removes one exact cookie key and one
+URL-shaped domain key, and grows by 431 entries overall.
+
+### Added
+
+- Consent-state coverage for AdOpt, AppConsent, DataGrail, OneTrust,
+  Usercentrics and WP Consent API, plus new CMP delivery domains.
+- Cookie signatures for Constructor, RTB House, Keycloak, AWS routing,
+  security and browser monitoring.
+- Domain coverage for chat, mapping, payments, booking, video and social
+  widgets, including Woosmap, MapTiler, Talkdesk, Unzer, Zenchef, TradingView
+  and FeedSpring.
+- Analytics, campaign and monitoring hosts for Airbrake, AppDynamics, Braze,
+  Netcore, Optimove, AnyTrack, Request Metrics and web-push services.
+- Domain signatures observed on Estonian and Icelandic websites, including
+  shared CDN and embedded-service hosts, from contributor research.
+
+### Fixed
+
+- Replaced the exact `AWSALBAPP-0` cookie entry with the documented
+  `AWSALBAPP-*` application-stickiness family, including its purpose and expiry.
+- Removed `umami.is/api` from the hostname catalogue: it contains a URL path,
+  not a hostname.
+- Aligned the `static.getclicky.com` company label with the existing Clicky
+  records.
+
+### Changed
+
+- Package metadata names Alex Zappa as the author. The public API, matcher
+  implementation and Node.js requirement are unchanged.
+
+### Acknowledgements
+
+Thanks to **Pasi R.** ([@PasiRuo](https://codeberg.org/PasiRuo)) for the researched
+cookie and domain additions and the follow-up source and descendant-matching
+checks.
+
+## [0.10.0] - 2026-10-26
 
 ### Highlights
 
@@ -79,7 +122,7 @@ Thanks to **Pasi R.** ([@PasiRuo](https://codeberg.org/PasiRuo)), an independent
 researcher, for contributing PRs with researched catalogue additions and fixes
 to cookie matching and domain-role handling.
 
-## [0.9.0] — 2026-10-03
+## [0.9.0] - 2026-10-03
 
 ### Highlights
 
@@ -149,7 +192,7 @@ hosts, marketing automation, session replay, and fraud prevention,
 every record checked against vendor documentation. Contributions like
 this are what keep the catalogue growing — thank you.
 
-## [0.8.0] — 2026-09-19
+## [0.8.0] - 2026-09-19
 
 ### Highlights
 
@@ -218,7 +261,7 @@ against vendor documentation, with entries dropped when the docs
 disappear. Contributions like this are what keep the catalogue growing —
 thank you.
 
-## [0.7.0] — 2026-09-05
+## [0.7.0] - 2026-09-05
 
 ### Highlights
 
@@ -239,7 +282,7 @@ release adds 3 new consent cookies and 1 consent domain.
 - README stats synced to actual data: 10,599 entries (4,208 cookies +
   6,391 domains), 3,003 unique companies.
 
-## [0.6.0] — 2026-07-05
+## [0.6.0] - 2026-07-05
 
 ### Highlights
 
@@ -269,7 +312,7 @@ authentication, CDN, and analytics vendors.
   collisions were double-counted. Actual counts: 10,595 entries, 3,000
   unique companies.
 
-## [0.5.0] — 2026-06-07
+## [0.5.0] - 2026-06-07
 
 ### Highlights
 
@@ -323,7 +366,7 @@ dangerously over-broad pattern, and corrects two corrupted attributions.
   Awin click cookie `awc` retains its own exact-match entry, so no real
   coverage is lost.
 
-## [0.4.0] — 2026-05-09
+## [0.4.0] - 2026-05-09
 
 ### Highlights
 
@@ -417,7 +460,7 @@ a separate project under different governance — we recommend it directly
 to anyone who wants the raw upstream catalogue. Without that work, this
 release would have been substantially smaller.
 
-## [0.3.0] — 2026-05-01
+## [0.3.0] - 2026-05-01
 
 ### Highlights
 
@@ -574,7 +617,7 @@ notice:
   the actual vendor was identifiable (Clearbit's `cb_*` family), or left
   unmatched where it wasn't (`bb_visitor_id`).
 
-## [0.2.0] — 2026-04-25
+## [0.2.0] - 2026-04-25
 
 ### Breaking changes
 
@@ -666,20 +709,21 @@ returns whatever shape your UI expects.
 - `scripts/normalize.js` updated to recognise `consent_burden` as a
   meta key when scanning for duplicate entry keys.
 
-## [0.1.2] — 2026-04-23
+## [0.1.2] - 2026-04-23
 
 - Data: regional CDN umbrellas, B2B deanonymisers, Google cross-site leaks
   added to the catalogue.
 
-## [0.1.1] — 2026-04-22
+## [0.1.1] - 2026-04-22
 
 - Data: HubSpot root domains added for regional CDN coverage.
 
-## [0.1.0] — 2026-04-21
+## [0.1.0] - 2026-04-21
 
 - Initial public release.
 
-[Unreleased]: https://codeberg.org/ConsentTheater/playbill/compare/v0.10.0...HEAD
+[Unreleased]: https://codeberg.org/ConsentTheater/playbill/compare/v0.11.0...HEAD
+[0.11.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.11.0
 [0.10.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.10.0
 [0.9.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.9.0
 [0.8.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.8.0
