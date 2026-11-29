@@ -80,7 +80,7 @@ const eeIsDomains = [
   ['parcely.app', 'Parcely', 'functional', 'minimal', 'https://www.parcely.app/'],
   ['reachmill.com', 'ReachMill OÜ', 'marketing', 'contested', 'https://www.reachmill.com/'],
   ['responsivevoice.org', 'ResponsiveVoice', 'functional', 'minimal', 'https://docs.responsivevoice.org/getting-started/quick-start/'],
-  ['rum-static.pingdom.net', 'SolarWinds (Pingdom)', 'analytics', 'required', 'https://documentation.solarwinds.com/en/success_center/pingdom/content/rum/about_rum.htm'],
+  ['rum-static.pingdom.net', 'SolarWinds (Pingdom)', 'analytics', 'contested', 'https://documentation.solarwinds.com/en/success_center/pingdom/content/rum/about_rum.htm'],
   ['sender.net', 'Sender', 'marketing', 'contested', 'https://www.sender.net/help/lead-capture/form-troubleshooting/'],
   ['shopify-assets.shopifycdn.com', 'Shopify', 'functional', 'contested', 'https://shopify.dev/docs/apps/build/admin/actions-blocks/connect-app-backend'],
   ['soundestlink.com', 'Omnisend', 'marketing', 'contested', 'https://soundestlink.com/'],
@@ -127,14 +127,15 @@ const overlappingChildren = [
   ['pro.fontawesome.com', { company: 'Font Awesome', category: 'functional', consent_burden: 'minimal' }],
   ['rum.pingdom.net', { company: 'SolarWinds (Pingdom)', category: 'analytics', consent_burden: 'contested' }],
   ['stackpath.bootstrapcdn.com', { company: 'StackPath', category: 'data_leak', consent_burden: 'minimal' }],
-  ['static.getclicky.com', { company: 'Roxr Software', category: 'data_leak', consent_burden: 'contested' }],
+  ['static.getclicky.com', { company: 'Clicky', category: 'data_leak', consent_burden: 'contested' }],
   ['static.wixstatic.com', { company: 'Wix', category: 'data_leak', consent_burden: 'contested' }],
   ['stream.cloudflare.com', { company: 'Cloudflare', category: 'data_leak', consent_burden: 'contested' }],
   ['use.fontawesome.com', { company: 'Fonticons', category: 'functional', consent_burden: 'minimal' }],
 ] as const;
 
 it.each(overlappingChildren)(
-  'keeps the existing child %s classified by its own entry', (host, expected) => {
+  'keeps the existing child %s and its subdomains classified by their own entry', (host, expected) => {
     expect(matchDomain(db, host)).toMatchObject(expected);
+    expect(matchDomain(db, 'x.' + host)).toMatchObject(expected);
   }
 );
