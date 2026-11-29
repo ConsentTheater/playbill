@@ -50,7 +50,7 @@ Thanks to **Pasi R.** ([@PasiRuo](https://codeberg.org/PasiRuo)) for the researc
 cookie and domain additions and the follow-up source and descendant-matching
 checks.
 
-## [0.10.0] — 2026-10-26
+## [0.10.0] - 2026-10-26
 
 ### Highlights
 
@@ -122,7 +122,7 @@ Thanks to **Pasi R.** ([@PasiRuo](https://codeberg.org/PasiRuo)), an independent
 researcher, for contributing PRs with researched catalogue additions and fixes
 to cookie matching and domain-role handling.
 
-## [0.9.0] — 2026-10-03
+## [0.9.0] - 2026-10-03
 
 ### Highlights
 
@@ -192,7 +192,7 @@ hosts, marketing automation, session replay, and fraud prevention,
 every record checked against vendor documentation. Contributions like
 this are what keep the catalogue growing — thank you.
 
-## [0.8.0] — 2026-09-19
+## [0.8.0] - 2026-09-19
 
 ### Highlights
 
@@ -261,7 +261,7 @@ against vendor documentation, with entries dropped when the docs
 disappear. Contributions like this are what keep the catalogue growing —
 thank you.
 
-## [0.7.0] — 2026-09-05
+## [0.7.0] - 2026-09-05
 
 ### Highlights
 
@@ -282,7 +282,7 @@ release adds 3 new consent cookies and 1 consent domain.
 - README stats synced to actual data: 10,599 entries (4,208 cookies +
   6,391 domains), 3,003 unique companies.
 
-## [0.6.0] — 2026-07-05
+## [0.6.0] - 2026-07-05
 
 ### Highlights
 
@@ -312,7 +312,7 @@ authentication, CDN, and analytics vendors.
   collisions were double-counted. Actual counts: 10,595 entries, 3,000
   unique companies.
 
-## [0.5.0] — 2026-06-07
+## [0.5.0] - 2026-06-07
 
 ### Highlights
 
@@ -366,7 +366,7 @@ dangerously over-broad pattern, and corrects two corrupted attributions.
   Awin click cookie `awc` retains its own exact-match entry, so no real
   coverage is lost.
 
-## [0.4.0] — 2026-05-09
+## [0.4.0] - 2026-05-09
 
 ### Highlights
 
@@ -460,7 +460,7 @@ a separate project under different governance — we recommend it directly
 to anyone who wants the raw upstream catalogue. Without that work, this
 release would have been substantially smaller.
 
-## [0.3.0] — 2026-05-01
+## [0.3.0] - 2026-05-01
 
 ### Highlights
 
@@ -617,7 +617,7 @@ notice:
   the actual vendor was identifiable (Clearbit's `cb_*` family), or left
   unmatched where it wasn't (`bb_visitor_id`).
 
-## [0.2.0] — 2026-04-25
+## [0.2.0] - 2026-04-25
 
 ### Breaking changes
 
@@ -709,16 +709,16 @@ returns whatever shape your UI expects.
 - `scripts/normalize.js` updated to recognise `consent_burden` as a
   meta key when scanning for duplicate entry keys.
 
-## [0.1.2] — 2026-04-23
+## [0.1.2] - 2026-04-23
 
 - Data: regional CDN umbrellas, B2B deanonymisers, Google cross-site leaks
   added to the catalogue.
 
-## [0.1.1] — 2026-04-22
+## [0.1.1] - 2026-04-22
 
 - Data: HubSpot root domains added for regional CDN coverage.
 
-## [0.1.0] — 2026-04-21
+## [0.1.0] - 2026-04-21
 
 - Initial public release.
 
