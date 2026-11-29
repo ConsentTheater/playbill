@@ -1,7 +1,7 @@
 {
   "category": "security",
   "description": "Bot detection, CAPTCHA, CSRF protection, fraud prevention, DDoS mitigation",
-  "stats": { "cookies": 110, "domains": 70, "companies": 72 },
+  "stats": { "cookies": 110, "domains": 71, "companies": 73 },
   "cookies": {
     ".AspNetCore.Antiforgery.": {"company":"Microsoft","service":"Microsoft","category":"security","consent_burden":"minimal","description":"Anti-forgery cookie is a security mechanism to defend against cross-site request forgery (CSRF) attacks.","lifetime":"Session","docs_url":"","pattern":true},
     ".Nop.Antiforgery": {"company":"nopCommerce","service":"nopCommerce","category":"security","consent_burden":"minimal","docs_url":"https://github.com/nopSolutions/nopCommerce/issues/6165","description":"nopCommerce anti-forgery token protecting form posts"},
@@ -127,6 +127,7 @@
     "arkoselabs.com": {"company":"Arkose Labs","service":"Arkose Bot Manager","category":"security","consent_burden":"contested","note":"Arkose documents client-api.arkoselabs.com for initial setup and company-specific API subdomains for deployment. Detection-only and visual-enforcement modes are separate; loading the client API does not establish that a challenge was displayed or passed.","docs_url":"https://developer.arkoselabs.com/docs/standard-setup"},
     "auth0.com": {"company":"Okta","service":"Auth0 Authentication","category":"security","consent_burden":"contested","note":"Auth0 documents tenant.auth0.com-style domains as authentication and identity API origins, with optional custom domains. A request alone does not establish a successful login or an account creation. Existing API, CDN and login-host roles remain authoritative; burden follows the existing domain entries.","docs_url":"https://auth0.com/docs/get-started/architecture-scenarios/business-to-business/architecture"},
     "b.px-cdn.net": {"company":"HUMAN Security","service":"Code Defender","category":"security","consent_burden":"minimal","docs_url":"https://github.com/HumanSecurity/perimeterx-node-core/commit/7b9f35ecf3c5af342eac54d25822d95467a07ed6"},
+    "browser-update.org": {"company":"Browser-Update.org (open-source project)","service":"Browser update notification script","category":"security","consent_burden":"minimal","note":"The vendor describes a browser-update notification and states it does not track users or collect personal information. The observed script load alone does not establish that any notification was shown to a visitor.","docs_url":"https://browser-update.org/"},
     "captcha.perimeterx.net": {"company":"HUMAN Security","service":"HUMAN (PerimeterX) Bot Defense","category":"security","consent_burden":"contested","docs_url":"https://www.humansecurity.com/privacy"},
     "captcha.px-cdn.net": {"company":"HUMAN Security","service":"HUMAN CAPTCHA","category":"security","consent_burden":"minimal","docs_url":"https://docs.humansecurity.com/applications/generic-cdn-first-party-config.mdx"},
     "cdn.akamai.com/bot-defense": {"company":"Akamai","service":"Akamai Bot Defense CDN","category":"security","consent_burden":"contested","docs_url":"https://www.akamai.com/legal/privacy-statement"},
