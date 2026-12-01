@@ -139,3 +139,104 @@ it.each(overlappingChildren)(
     expect(matchDomain(db, 'x.' + host)).toMatchObject(expected);
   }
 );
+
+// de network-trace domain signatures
+const deDomains = [
+  ['adcell.com', 'Firstlead GmbH', 'advertising', 'required_strict', 'https://www.adcell.de/'],
+  ['adindex.com', 'adindex GmbH', 'advertising', 'required', 'https://www.adindex.com/terms-and-conditions'],
+  ['alfahosting.de', 'Alfahosting GmbH', 'functional', 'minimal', 'https://alfahosting.de/homepage-baukasten/'],
+  ['app.ecwid.com', 'Ecwid (Lightspeed)', 'functional', 'contested', 'https://support.ecwid.com/hc/en-us/articles/115004678945-Ecwid-for-any-website'],
+  ['arzt-direkt.de', 'zollsoft GmbH', 'functional', 'minimal', 'https://arzt-direkt.de/handbuch/online-terminkalender/ersteinrichtung/'],
+  ['averdo.com', 'QE GmbH & Co. KG (averdo)', 'functional', 'minimal', 'http://www.averdo.net/'],
+  ['besucherzaehler-kostenlos.de', 'Georg Hartmann', 'data_leak', 'minimal', 'https://www.besucherzaehler-kostenlos.de/'],
+  ['chayns-static.space', 'Tobit.Software', 'functional', 'minimal', 'https://tobit.com/chayns'],
+  ['check24.net', 'Check24', 'advertising', 'required_strict', 'https://www.check24.net/pp-agb/'],
+  ['churchdesk.com', 'ChurchDesk Ltd.', 'functional', 'minimal', 'https://churchdesk.com/en/about/churchdesk'],
+  ['cockpit.legal', 'Legalcore AG', 'consent', 'minimal', 'https://www.cockpit.legal/'],
+  ['coco-online.de', 'Schlütersche Marketing Holding GmbH & The Digital Architects GmbH', 'functional', 'minimal', 'https://schluetersche.de/auftragsverarbeitung'],
+  ['collector.leadinfo.net', 'Leadinfo', 'analytics', 'required_strict', 'https://help.leadinfo.com/en/do-i-have-to-ask-visitors-for-their-consent-before-using-leadinfo'],
+  ['contabostorage.com', 'Contabo', 'functional', 'minimal', 'https://docs.contabo.com/docs/storage/object-storage/'],
+  ['creativecloud.com', 'Adobe', 'functional', 'minimal', 'https://blog.adobe.com/en/publish/2018/10/15/typekit-is-adobe-fonts'],
+  ['digiaccess.org', 'digi·access GmbH', 'functional', 'minimal', 'https://www.digiaccess.org/en/'],
+  ['digidor.de', 'digidor GmbH', 'functional', 'minimal', 'https://www.digidor.de/'],
+  ['digistore24-scripts.com', 'Digistore24', 'advertising', 'required', 'https://www.digistore24.com/en-ie/'],
+  ['dirs21.de', 'TourOnline AG', 'functional', 'minimal', 'https://www.dirs21.de/en/'],
+  ['docmedico-rezeption.de', 'DocMedico GmbH', 'functional', 'contested', 'https://www.docmedico.de/integration'],
+  ['docmedico.de', 'DocMedico GmbH', 'functional', 'minimal', 'https://www.docmedico.de/'],
+  ['docplanner.com', 'Docplanner Group', 'functional', 'minimal', 'https://www.docplanner.com/'],
+  ['dovendi.com', 'Dovendi (HJE, Amsterdam)', 'analytics', 'contested', 'https://dovendi.com/en/about-us'],
+  ['dr-flex.de', 'Dr. Flex GmbH', 'functional', 'minimal', 'https://dr-flex.de/unternehmen'],
+  ['emailsys1a.net', 'Positive Group Deutschland GmbH (rapidmail)', 'marketing', 'contested', 'https://www.rapidmail.com/de/servicedomain/emailsys1a.net'],
+  ['feedbackcompany.com', 'The Feedback Company B.V.', 'functional', 'contested', 'https://www.feedbackcompany.com/en-in/privacy-statement/'],
+  ['funnelcockpit.com', 'FunnelCockpit (GbR; Just Viral GmbH & Co. KG)', 'marketing', 'contested', 'https://funnelcockpit.com/about/'],
+  ['fupa.net', 'FuPa GmbH', 'functional', 'minimal', 'https://widget.fupa.net/'],
+  ['gambiohub.com', 'Gambio GmbH', 'functional', 'minimal', 'https://www.gambio.de/hub'],
+  ['giantpanda.media', 'Giant Panda LLC', 'advertising', 'required_strict', 'https://giantpanda.com/llms-full.txt'],
+  ['haendlerbund.de', 'Händlerbund Legal GmbH', 'data_leak', 'minimal', 'https://www.haendlerbund.de/de/leistungen/vertrauensloesungen'],
+  ['heatmap.it', 'Heatmap.com', 'analytics', 'required', 'https://heatmap.it/'],
+  ['heyflow.com', 'Heyflow GmbH', 'functional', 'contested', 'https://help.heyflow.com/en/articles/12050858-embedding-inline-or-popup-intro'],
+  ['hpage.com', 'hPage', 'functional', 'minimal', 'https://support.hpage.com/en/account/several-websites-in-one-account/'],
+  ['imcounter.com', 'ImCounter.com', 'analytics', 'contested', 'https://www.imcounter.com/'],
+  ['it-recht-kanzlei.de', 'IT-Recht Kanzlei', 'data_leak', 'minimal', 'https://www.it-recht-kanzlei.de/trust-widget.php'],
+  ['jameda-elements.de', 'Jameda GmbH', 'data_leak', 'contested', 'https://www.jameda.de/datenschutz'],
+  ['leadinfo.com', 'Leadinfo', 'analytics', 'required_strict', 'https://www.leadinfo.com/en/frequently-asked-questions/'],
+  ['livepages.de', 'STRATO GmbH', 'functional', 'minimal', 'https://www.strato.de/faq/homepage-baukasten/Abschaltung-LivePages/'],
+  ['medatixx.de', 'medatixx GmbH & Co. KG', 'functional', 'minimal', 'https://arztsoftware.medatixx.de/zusatzloesungen/xwebtermin'],
+  ['mywebsite-editor.com', 'IONOS SE', 'functional', 'minimal', 'https://www.ionos.de/hilfe/websites-shops/mywebsite-2008-2017/problemloesungen-fuer-mywebsite-1/unterstuetzte-browser-des-mywebsite-editors/'],
+  ['nameshift.com', 'Nameshift.com', 'functional', 'minimal', 'https://buy.nameshift.com/en-us'],
+  ['onepage.me', 'Onepage GmbH', 'analytics', 'required', 'https://onepage.io/pricing'],
+  ['opentable.de', 'OpenTable', 'functional', 'minimal', 'https://www.opentable.de/restaurant-solutions/'],
+  ['parklogic.com', 'ParkLogic Pty Ltd', 'advertising', 'required_strict', 'https://parklogic.com/about-us'],
+  ['plentyone.com', 'PlentyONE', 'functional', 'minimal', 'https://knowledge.plentyone.com/de-de/manual/main/artikel/bilder.html'],
+  ['privacypolicies.com', 'PrivacyPolicies.com', 'consent', 'minimal', 'https://www.privacypolicies.com/cookie-consent/'],
+  ['pro.doctolib.de', 'Doctolib', 'data_leak', 'minimal', 'https://www.doctolib.de/orthopadie/berlin/gerhard-eller'],
+  ['provenexpert.com', 'Expert Systems AG', 'functional', 'contested', 'https://developer.provenexpert.com/'],
+  ['provenexpert.net', 'Expert Systems AG', 'functional', 'contested', 'https://www.provenexpert.com/en-us/terms-and-conditions-of-use/'],
+  ['resmio.com', 'resmio GmbH', 'functional', 'minimal', 'https://www.resmio.com/en/help/first-steps-faq/'],
+  ['revive-adserver.net', 'Revive Adserver', 'advertising', 'required_strict', 'https://www.revive-adserver.com/how-to/create-zone-invocation-code/'],
+  ['salesviewer.org', 'SalesViewer', 'analytics', 'required', 'https://www.salesviewer.com/en/platform/data-protection/'],
+  ['seondf.com', 'SEON', 'functional', 'contested', 'https://docs.seon.io/api-reference/deprecated-versions'],
+  ['sharkness-media.de', 'Sharkness Media GmbH & Co. KG', 'functional', 'minimal', 'https://www.sharkness.de/'],
+  ['shopvote.de', 'SHOPVOTE', 'data_leak', 'contested', 'https://www.shopvote.de/unternehmen'],
+  ['smoobu.com', 'Smoobu', 'functional', 'minimal', 'https://www.smoobu.com/en/booking-system-engine-vacation-rental/'],
+  ['superchat.de', 'SuperX GmbH', 'functional', 'contested', 'https://www.superchat.de/produkt/live-chat'],
+  ['trustami.com', 'Trustami GmbH', 'functional', 'contested', 'https://www.trustami.com/integration/'],
+  ['trustedshops.com', 'Trusted Shops', 'functional', 'contested', 'https://help.etrusted.com/hc/de/articles/23970875894034-Wie-kann-ich-das-Trustbadge-ohne-Plugin-in-meine-Webseite-integrieren'],
+  ['trustlocal.de', 'Trustlocal DACH GmbH', 'data_leak', 'contested', 'https://trustlocal.de/blog/fur-unternehmen/trustlocal-bewertungs-widget/'],
+  ['verwaltungsportal.de', 'PortUNA Neue Medien GmbH', 'functional', 'minimal', 'https://admin.verwaltungsportal.de/datenschutz'],
+  ['website-start.de', 'IONOS SE', 'functional', 'minimal', 'https://www.ionos.de/hilfe/domains/glossar-domain-fachbegriffe-verstaendlich-erklaert/system-domain/'],
+  ['wipe.de', 'TENSQUARE GmbH', 'analytics', 'required', 'https://wipe-analytics.de/privacy'],
+  ['wkdb-siegel.de', '11880 Internet Services AG', 'data_leak', 'minimal', 'https://business.werkenntdenbesten.de/bewertungsmanagement'],
+  ['worldsoft-cms.info', 'Worldsoft AG', 'functional', 'minimal', 'https://www.worldsoft-cms.info/'],
+  ['xregional.de', 'xregional.de (Aachen Region publisher)', 'data_leak', 'minimal', 'https://xregional.de/'],
+] as const;
+
+it.each(deDomains)(
+  'documents observed .de domain family %s', (domain, company, category, burden, docsUrl) => {
+    const match = matchDomain(db, domain);
+    expect(match).toMatchObject({ company, category, consent_burden: burden });
+    expect(match?.docs_url).toBe(docsUrl);
+    expect(matchDomain(db, domain + '.attacker.example')).toBeNull();
+  }
+);
+
+const deOverlaps = [
+  ['app.leadinfo.net', { company: 'Leadinfo', category: 'analytics', consent_burden: 'required_strict' }],
+  ['cdn.ecwid.com', { company: 'Ecwid (Lightspeed)', category: 'functional', consent_burden: 'contested' }],
+  ['cdn.leadinfo.net', { company: 'Leadinfo', category: 'analytics', consent_burden: 'required_strict' }],
+  ['www.doctolib.de', { company: 'Doctolib', category: 'analytics', consent_burden: 'required' }],
+] as const;
+
+it.each(deOverlaps)(
+  'keeps the existing child %s classified by its own entry', (host, expected) => {
+    expect(matchDomain(db, host)).toMatchObject(expected);
+    expect(matchDomain(db, 'x.' + host)).toMatchObject(expected);
+  }
+);
+
+it('documents the WP Consent API per-service consent cookie', () => {
+  expect(matchCookie(db, 'wp_consent_consented_services')).toMatchObject({
+    company: 'WordPress Contributors', category: 'consent', consent_burden: 'minimal',
+  });
+  expect(matchCookie(db, 'wp_consent_consented_services')?.docs_url).toBe('https://raw.githubusercontent.com/WordPress/wp-consent-level-api/master/inc/api-functions.php');
+});
