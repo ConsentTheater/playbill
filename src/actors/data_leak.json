@@ -1,7 +1,7 @@
 {
   "category": "data_leak",
   "description": "Third-party resources that expose visitor IP addresses — fonts, embeds, CDNs, maps",
-  "stats": { "cookies": 0, "domains": 817, "companies": 553 },
+  "stats": { "cookies": 0, "domains": 818, "companies": 554 },
   "cookies": {
   },
   "domains": {
@@ -767,6 +767,7 @@
     "wallet.polygon.technology": {"company":"Polygon Labs","service":"Polygon Bridge","category":"data_leak","consent_burden":"required","docs_url":"https://polygon.technology/privacy-policy"},
     "web.app": {"company":"Google","service":"Firebase Hosting","category":"data_leak","consent_burden":"minimal","note":"Firebase-hosted sites expose visitor IP to Google Cloud","docs_url":"https://firebase.google.com/support/privacy"},
     "webanalytics.bund.de": {"company":"German Federal Government","service":"German Federal Web Analytics","category":"data_leak","consent_burden":"minimal","note":"Self-hosted Matomo analytics for German federal websites; IP data stays in EU","docs_url":"https://www.bund.de/DE/Datenschutz/datenschutz_node.html"},
+    "websitecarbon.com": {"company":"Scamper Ltd","service":"Website Carbon Badge","category":"data_leak","consent_burden":"contested","note":"The Website Carbon badge sends the full current page URL to its measurement API and caches the returned badge data in localStorage.","docs_url":"https://www.websitecarbon.com/badge/"},
     "webtools.europa.eu/analytics": {"company":"European Commission","service":"Europa.eu Extended Analytics","category":"data_leak","consent_burden":"contested","note":"EU Commission extended analytics endpoint transmitting citizen browsing data from EU institution sites","docs_url":"https://ec.europa.eu/info/cookies_en"},
     "widget.accuweather.com": {"company":"AccuWeather","service":"AccuWeather Embed Widget","category":"data_leak","consent_burden":"required","note":"AccuWeather widget leaks visitor IP for geolocation-based weather display — AccuWeather previously caught sharing location data without consent","docs_url":"https://www.accuweather.com/en/privacy"},
     "widget.intercom.io": {"company":"Intercom","service":"Intercom Chat Widget","category":"data_leak","consent_burden":"contested","note":"Intercom messenger widget leaks visitor IP and browsing context before any interaction","docs_url":"https://www.intercom.com/legal/privacy"},
