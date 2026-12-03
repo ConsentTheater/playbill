@@ -1,7 +1,7 @@
 {
   "category": "marketing",
   "description": "Email marketing, SMS, push notifications, CRM tracking, marketing automation, lead capture",
-  "stats": { "cookies": 525, "domains": 698, "companies": 534 },
+  "stats": { "cookies": 525, "domains": 700, "companies": 536 },
   "cookies": {
     "6suuid": {"company":"6sense","service":"6sense WebTag","category":"marketing","consent_burden":"required","description":"Third-party unique visitor identifier managed by the 6sense WebTag.","lifetime":"2 years 12 hours","note":"The vendor distinguishes this identifier from website-specific first-party visitor and session cookies. No named-person identity is inferred from the cookie alone.","docs_url":"https://support.6sense.com/docs/6sense-cookies-and-browser-storage"},
     "A": {"company":"Google","service":"Google","category":"marketing","consent_burden":"required","description":"Google uses this cookies to make advertising more engaging to users and more valuable to publishers and advertisers","lifetime":"17 days","docs_url":"https://business.safety.google/privacy/"},
@@ -923,6 +923,7 @@
     "email.wise.com": {"company":"Wise","service":"Wise Email Marketing","category":"marketing","consent_burden":"required","docs_url":"https://wise.com/privacy-policy"},
     "email.zomato.com": {"company":"Zomato","service":"Zomato Email Marketing","category":"marketing","consent_burden":"required","docs_url":"https://www.zomato.com/privacy"},
     "email.zooplus.com": {"company":"Zooplus","service":"Zooplus Email Marketing","category":"marketing","consent_burden":"required","docs_url":"https://www.zooplus.com/content/privacy"},
+    "emailsys1a.net": {"company":"Positive Group Deutschland GmbH (rapidmail)","service":"rapidmail service domain for newsletter delivery and newsletter links","category":"marketing","consent_burden":"contested","note":"The service-domain page names emailsys1a.net as rapidmail infrastructure for newsletter sending and links; the footer names Positive Group Deutschland GmbH. The request is a stylesheet before consent. The page does not describe that asset, cookies or consent; marketing/contested is limited to the service domain.","docs_url":"https://www.rapidmail.com/de/servicedomain/emailsys1a.net"},
     "embed.convertkit.com": {"company":"ConvertKit (Kit)","service":"ConvertKit Embed Forms","category":"marketing","consent_burden":"contested","docs_url":"https://convertkit.com/privacy"},
     "embed.substack.com": {"company":"Substack","service":"Substack Embed","category":"marketing","consent_burden":"contested","docs_url":"https://substack.com/privacy"},
     "embedsocial.com": {"company":"EmbedSocial","service":"EmbedSocial UGC galleries","category":"marketing","consent_burden":"contested","docs_url":"https://embedsocial.com/privacy-policy/","note":"User-generated content galleries, review widgets and social feeds for brand sites. Vendor policy describes cookies and other tracking technologies used with its authorised partners."},
@@ -943,6 +944,7 @@
     "forms.aweber.com": {"company":"AWeber","service":"AWeber Forms","category":"marketing","consent_burden":"required","docs_url":"https://www.aweber.com/privacy.htm"},
     "forms.hubspot.com": {"company":"HubSpot","service":"HubSpot Forms","category":"marketing","consent_burden":"contested","docs_url":"https://knowledge.hubspot.com/reports/what-cookies-does-hubspot-set-in-a-visitor-s-browser"},
     "forms.shopifyapps.com": {"company":"Shopify","service":"Shopify Forms","category":"marketing","consent_burden":"required","docs_url":"https://apps.shopify.com/shopify-forms"},
+    "funnelcockpit.com": {"company":"FunnelCockpit (GbR; Just Viral GmbH & Co. KG)","service":"FunnelCockpit marketing software and hosted funnel/page asset delivery","category":"marketing","consent_burden":"contested","note":"The vendor about page describes marketing software and names the GbR and Just Viral GmbH & Co. KG as operators. The trace shows static.funnelcockpit.com assets before consent. The page does not name that host or describe cookies; marketing/contested is limited to hosted page delivery.","docs_url":"https://funnelcockpit.com/about/"},
     "getblue.io": {"company":"Blue","service":"Blue","category":"marketing","consent_burden":"required","docs_url":"https://getblue.io/privacy/en/"},
     "getresponse.com": {"company":"GetResponse","service":"GetResponse Platform","category":"marketing","consent_burden":"required","docs_url":"https://www.getresponse.com/legal/privacy"},
     "getreview.io": {"company":"ИП Мигальников Андрей Александрович","service":"GetReview video widgets","category":"marketing","consent_burden":"contested","note":"Delivers GetReview video-review and shopping widgets from app.getreview.io. A widget request does not establish that a visitor recorded or submitted a video.","docs_url":"https://getreview.io/help/installation/custom-cms"},
