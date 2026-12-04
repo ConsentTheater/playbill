@@ -1,7 +1,7 @@
 {
   "category": "analytics",
   "description": "Usage measurement, audience insights, A/B testing, monitoring, CDP, attribution",
-  "stats": { "cookies": 1123, "domains": 2082, "companies": 1493 },
+  "stats": { "cookies": 1124, "domains": 2082, "companies": 1493 },
   "cookies": {
     "2c.cId": {"company":"Nosto","service":"Nosto","category":"analytics","consent_burden":"required_strict","docs_url":"https://help.nosto.com/en/articles/1834555-nosto-cookie-summary","description":"Nosto recognises the returning browser for onsite personalisation"},
     "888_analytics_*": {"company":"888 Holdings","service":"888 Analytics","category":"analytics","description":"888 Holdings gambling analytics for casino and sports betting player behavior measurement","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.888.com/security-and-privacy/privacy-policy/"},
@@ -430,6 +430,7 @@
     "atid": {"company":"Piano","service":"Piano Analytics","category":"analytics","consent_burden":"required","docs_url":"https://developers.piano.io/analytics/data-collection/general/cookie-storage/","description":"Piano Analytics server-side visitor identifier"},
     "atidvisitor": {"company":"Piano (AT Internet)","service":"AT Internet/Piano Analytics","category":"analytics","description":"Piano/AT Internet visitor identification cookie storing unique numeric visitor identifier","consent_burden":"contested","lifetime":"13 months","docs_url":"https://www.atinternet.com/en/privacy/"},
     "atidx": {"company":"Piano","service":"Piano Analytics","category":"analytics","consent_burden":"contested","docs_url":"https://docs.piano.io/en/analytics/concept-of-visitors","description":"Piano Analytics cross-site visitor identifier"},
+    "atlassian-csm-widget-sessionId": {"company":"Atlassian","service":"Atlassian Customer Service Management Widget","category":"analytics","description":"Identifier used for operational widget usage analytics.","consent_burden":"required","docs_url":"https://support.atlassian.com/customer-service-management/docs/about-widget-cookies/","note":"JavaScript-readable widget cookies documented by Atlassian. The vendor describes session continuity and analytics separately; loading a resource does not establish that a visitor opted in.","lifetime":"7 days, refreshed on each widget script load"},
     "atlassian_*": {"company":"Atlassian","service":"Atlassian Analytics","category":"analytics","description":"Atlassian product analytics cookie for Jira, Confluence, and Trello usage tracking","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://www.atlassian.com/legal/privacy-policy"},
     "atlassian_tracking_*": {"company":"Atlassian","service":"Atlassian Web Analytics","category":"analytics","description":"Atlassian suite analytics for Jira/Confluence usage tracking and feature adoption measurement","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.atlassian.com/legal/privacy-policy"},
     "atresmedia_*": {"company":"Atresmedia","service":"Atresmedia Analytics","category":"analytics","description":"Spanish media group Atresmedia analytics cookie for Antena 3 and La Sexta viewer tracking","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.atresmedia.com/politica-de-privacidad/"},
