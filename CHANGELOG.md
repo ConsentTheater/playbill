@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- 799 cookie signatures and the `pagent.ai` SDK domain across four further
+  Week 49 catalogue batches. Wildcard families count as one signature each.
+- Authentication, application, consent, analytics and security coverage for
+  enterprise platforms, hosted services and browser integrations.
+- Regression checks for AWS cookie shards, consent-state signatures,
+  application-cookie ownership, wildcard boundaries and the pagent SDK host.
+
+### Fixed
+
+- CHEQ records share one company name and link to the current cookie policy.
+  Corrected the documented `_cq_duid` and `_cq_suid` lifetimes.
+
 ## [0.11.0] - 2026-11-29
 
 ### Highlights
