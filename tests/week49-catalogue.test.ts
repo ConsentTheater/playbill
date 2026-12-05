@@ -21,6 +21,11 @@ it.each([
   expect(matchCookie(db, name)?.matchedPattern).toBeUndefined();
 });
 
+it('keeps Oracle CkID separate from Rakuten ckid', () => {
+  expect(matchCookie(db, 'CkID')).toMatchObject({ company: 'Oracle', category: 'functional', consent_burden: 'minimal' });
+  expect(matchCookie(db, 'ckid')).toMatchObject({ company: 'Rakuten Advertising', category: 'advertising', consent_burden: 'required' });
+});
+
 it.each([
   ['lihc_auth_*', 'LinkedIn', 'functional', 'minimal'],
   ['RSSO_OIDC_*', 'HelixOps', 'functional', 'minimal'],
