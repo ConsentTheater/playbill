@@ -1,7 +1,7 @@
 {
   "category": "analytics",
   "description": "Usage measurement, audience insights, A/B testing, monitoring, CDP, attribution",
-  "stats": { "cookies": 1275, "domains": 2082, "companies": 1510 },
+  "stats": { "cookies": 1276, "domains": 2082, "companies": 1510 },
   "cookies": {
     "2c.cId": {"company":"Nosto","service":"Nosto","category":"analytics","consent_burden":"required_strict","docs_url":"https://help.nosto.com/en/articles/1834555-nosto-cookie-summary","description":"Nosto recognises the returning browser for onsite personalisation"},
     "888_analytics_*": {"company":"888 Holdings","service":"888 Analytics","category":"analytics","description":"888 Holdings gambling analytics for casino and sports betting player behavior measurement","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.888.com/security-and-privacy/privacy-policy/"},
@@ -883,6 +883,7 @@
     "microsoftSsoRegisterSource": {"company":"Lucid Software","service":"Lucid","category":"analytics","consent_burden":"required","description":"Records the Microsoft SSO registration source for internal reporting.","docs_url":"https://lucid.co/cookies","lifetime":"30 minutes","note":"Published nominal duration; browser limits and the enabled feature can change availability."},
     "miro_*": {"company":"Miro","service":"Miro Board Embeds","category":"analytics","description":"Miro collaborative whiteboard cookie for embedded board view tracking and session management","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://miro.com/legal/privacy-policy/"},
     "miro_analytics_*": {"company":"Miro","service":"Miro Web Analytics","category":"analytics","description":"Miro whiteboard analytics for board engagement and collaboration session tracking","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://miro.com/legal/privacy-policy/"},
+    "mm_experiences": {"company":"Sprout Social","service":"Sprout Social","category":"analytics","consent_burden":"required","description":"Remembers which Sprout Social A/B tests the visitor has encountered.","docs_url":"https://sproutsocial.com/legal/cookie-notice/sproutsocial-platform/","lifetime":"1 year"},
     "mobile_de_*": {"company":"mobile.de","service":"mobile.de","category":"analytics","description":"mobile.de German car marketplace cookie for vehicle search analytics and remarketing","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.mobile.de/service/privacyPolicy.html"},
     "monday_*": {"company":"Monday.com","service":"Monday.com Extended","category":"analytics","description":"Monday.com work management platform cookie for embedded board analytics and user tracking","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://monday.com/l/privacy/"},
     "monday_analytics_*": {"company":"Monday.com","service":"Monday.com Web Analytics","category":"analytics","description":"Monday.com work management analytics for workspace engagement and subscription funnel tracking","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://monday.com/l/privacy/"},
