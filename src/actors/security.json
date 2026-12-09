@@ -1,7 +1,7 @@
 {
   "category": "security",
   "description": "Bot detection, CAPTCHA, CSRF protection, fraud prevention, DDoS mitigation",
-  "stats": { "cookies": 466, "domains": 77, "companies": 125 },
+  "stats": { "cookies": 468, "domains": 77, "companies": 126 },
   "cookies": {
     "!Proxy!GatewayJSESSIONID": {"company":"SAP","service":"SAP Signavio","category":"security","consent_burden":"minimal","description":"Maintains BTP gateway account authentication.","docs_url":"https://www.signavio.com/product-cookie/","lifetime":"Session"},
     ".AspNetCore.Antiforgery.": {"company":"Microsoft","service":"Microsoft","category":"security","consent_burden":"minimal","description":"Anti-forgery cookie is a security mechanism to defend against cross-site request forgery (CSRF) attacks.","lifetime":"Session","docs_url":"","pattern":true},
@@ -209,6 +209,8 @@
     "act_token": {"company":"Stripe","service":"Stripe","category":"security","consent_burden":"minimal","description":"Maintains the account-confirmation email token.","docs_url":"https://stripe.com/es/cookie-settings","lifetime":"Session","note":"Feature-specific cookie from Stripe's inventory; not every Stripe-powered checkout uses Dashboard, documentation or support cookies."},
     "acw_tc": {"company":"Alibaba Cloud","service":"Web Application Firewall","category":"security","consent_burden":"minimal","docs_url":"https://www.alibabacloud.com/help/en/waf/web-application-firewall-3-0/configure-custom-rules-to-defend-against-specific-requests","description":"Alibaba Cloud session identifier used to count request frequency for web-application security rules."},
     "adminsid": {"company":"MyBB","service":"MyBB Forum","category":"security","consent_burden":"minimal","description":"Maintains the MyBB administrator session identifier.","docs_url":"https://docs.mybb.com/1.8/development/cookies/","note":"This unprefixed name applies when MyBB's configurable cookie prefix is empty."},
+    "adxe_vid_s": {"company":"Adxe","service":"Adxe","category":"security","description":"Adxe identifier-possession proof used to authorise an opt-out for that advertising identifier.","consent_burden":"minimal","docs_url":"https://adxe.com/privacy"},
+    "adxe_vid_s_p": {"company":"Adxe","service":"Adxe","category":"security","description":"Partitioned copy of the Adxe identifier-possession proof used to authorise an opt-out.","consent_burden":"minimal","docs_url":"https://adxe.com/privacy"},
     "agencyID": {"company":"Huawei","service":"Huawei Cloud EU Website","category":"security","consent_burden":"minimal","description":"Maintains an identified session on the Huawei Cloud European website.","docs_url":"https://www.huaweicloud.com/eu/declaration/sa_cookies.html","lifetime":"Session"},
     "agent-authn-session": {"company":"Ping Identity","service":"Ping Web Agent","category":"security","consent_burden":"minimal","description":"Binds a Ping Web Agent pre-authentication response to the browser session that started the sign-in flow. The cookie holds a random binding value rather than the pre-authentication state itself.","docs_url":"https://docs.pingidentity.com/web-agents/2026/user-guide/cookies.html","lifetime":"Session"},
     "ak_bmsc": {"company":"Akamai","service":"Akamai Bot Manager","category":"security","description":"Akamai Bot Manager session cookie for distinguishing human from bot traffic","consent_burden":"contested","lifetime":"session","docs_url":"https://www.akamai.com/legal/privacy-statement"},
