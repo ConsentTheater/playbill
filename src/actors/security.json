@@ -1,7 +1,7 @@
 {
   "category": "security",
   "description": "Bot detection, CAPTCHA, CSRF protection, fraud prevention, DDoS mitigation",
-  "stats": { "cookies": 468, "domains": 77, "companies": 126 },
+  "stats": { "cookies": 469, "domains": 77, "companies": 127 },
   "cookies": {
     "!Proxy!GatewayJSESSIONID": {"company":"SAP","service":"SAP Signavio","category":"security","consent_burden":"minimal","description":"Maintains BTP gateway account authentication.","docs_url":"https://www.signavio.com/product-cookie/","lifetime":"Session"},
     ".AspNetCore.Antiforgery.": {"company":"Microsoft","service":"Microsoft","category":"security","consent_burden":"minimal","description":"Anti-forgery cookie is a security mechanism to defend against cross-site request forgery (CSRF) attacks.","lifetime":"Session","docs_url":"","pattern":true},
@@ -187,6 +187,7 @@
     "_longreads_prod_new": {"company":"Automattic","service":"Longreads","category":"security","consent_burden":"minimal","description":"Authenticates a signed-in Longreads member.","docs_url":"https://automattic.com/cookies/"},
     "_nss": {"company":"Nette","service":"Nette Http","category":"security","consent_burden":"minimal","docs_url":"https://blog.nette.org/en/news-in-nette-http-3-1","description":"Nette same-site cookie used to detect cross-site requests for CSRF protection."},
     "_pbd": {"company":"Productboard","service":"Productboard","category":"security","consent_burden":"minimal","description":"Maintains the active Productboard user session.","docs_url":"https://www.productboard.com/cookies/2025-09-08/","lifetime":"14 days"},
+    "_pqs": {"company":"Transfon Ltd","service":"WAF360","category":"security","description":"WAF360 traffic-quality session token used to detect invalid traffic.","consent_burden":"contested","docs_url":"https://www.biddingstack.com/privacy","note":"Documented traffic-quality purpose; this record does not establish a broader tracking profile or a consent exemption."},
     "_px3": {"company":"HUMAN Security","service":"HUMAN (PerimeterX) Bot Defense","category":"security","description":"PerimeterX/HUMAN advanced bot detection cookie with behavioral analysis data","consent_burden":"contested","lifetime":"session","docs_url":"https://www.humansecurity.com/privacy"},
     "_pxde": {"company":"HUMAN Security","service":"HUMAN (PerimeterX) Bot Defense","category":"security","description":"PerimeterX/HUMAN debug-state cookie companion to _px3/_pxvid for bot detection","consent_burden":"minimal","lifetime":"session","docs_url":"https://www.humansecurity.com/privacy"},
     "_pxhd": {"company":"HUMAN Security","service":"HUMAN (PerimeterX) Bot Defense","category":"security","description":"PerimeterX/HUMAN bot detection cookie storing browser fingerprint data","consent_burden":"contested","lifetime":"1 year","docs_url":"https://www.humansecurity.com/privacy"},
