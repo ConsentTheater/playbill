@@ -1,7 +1,7 @@
 {
   "category": "security",
   "description": "Bot detection, CAPTCHA, CSRF protection, fraud prevention, DDoS mitigation",
-  "stats": { "cookies": 469, "domains": 77, "companies": 127 },
+  "stats": { "cookies": 469, "domains": 78, "companies": 127 },
   "cookies": {
     "!Proxy!GatewayJSESSIONID": {"company":"SAP","service":"SAP Signavio","category":"security","consent_burden":"minimal","description":"Maintains BTP gateway account authentication.","docs_url":"https://www.signavio.com/product-cookie/","lifetime":"Session"},
     ".AspNetCore.Antiforgery.": {"company":"Microsoft","service":"Microsoft","category":"security","consent_burden":"minimal","description":"Anti-forgery cookie is a security mechanism to defend against cross-site request forgery (CSRF) attacks.","lifetime":"Session","docs_url":"","pattern":true},
@@ -517,6 +517,7 @@
     "dcbprotect.com": {"company":"Evina","service":"DCBprotect","category":"security","consent_burden":"minimal","note":"DCBprotect runs sensors on carrier-billing payment pages to compare behavior with fraud patterns. Evina's product page documents the api.dcbprotect.com script endpoint.","docs_url":"https://www.evina.com/products/dcbprotect/"},
     "duosecurity.com": {"company":"Cisco","service":"Duo Authentication","category":"security","consent_burden":"minimal","note":"Duo identifies duosecurity.com subdomains as the service domain for its commercial authentication editions; the federal service uses a different domain.","docs_url":"https://help.duo.com/s/article/8720?language=en_US"},
     "edge.sdk.awswaf.com": {"company":"Amazon Web Services","service":"AWS WAF","category":"security","consent_burden":"minimal","note":"AWS WAF JavaScript challenge SDK hosts observed under this suffix; the parent key matches customer subdomains without a literal wildcard.","docs_url":"https://docs.aws.amazon.com/waf/latest/developerguide/waf-javascript-api-csp.html"},
+    "edge.waf360.com": {"company":"Transfon Ltd","service":"WAF360","category":"security","consent_burden":"contested","docs_url":"https://www.transfon.com/security","note":"WAF360 traffic-quality and invalid-traffic detection service; this record does not establish a general tracking profile or a consent exemption."},
     "eu.frcapi.com": {"company":"Friendly Captcha","service":"Friendly Captcha","category":"security","consent_burden":"minimal","docs_url":"https://developer.friendlycaptcha.com/docs/v2/guides/eu-endpoint"},
     "fraud0.com": {"company":"fraud0","service":"fraud0 fraud detection","category":"security","consent_burden":"minimal","docs_url":"https://www.fraud0.com/privacy-policy","note":"Device and transaction risk scoring used by checkout and account flows. Listed here as security rather than analytics because the fingerprint is used to block fraud rather than to profile visitors."},
     "friendly-captcha.com": {"company":"Friendly Captcha","service":"Friendly Captcha","category":"security","consent_burden":"minimal","note":"Privacy-friendly CAPTCHA alternative using proof-of-work; GDPR-compliant by design","docs_url":"https://friendlycaptcha.com/legal/privacy/"},

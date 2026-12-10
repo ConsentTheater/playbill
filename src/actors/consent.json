@@ -1,7 +1,7 @@
 {
   "category": "consent",
   "description": "Consent Management Platforms (CMPs) — cookie banners, consent storage, preference management",
-  "stats": { "cookies": 188, "domains": 135, "companies": 179 },
+  "stats": { "cookies": 188, "domains": 136, "companies": 179 },
   "cookies": {
     "ADK_OPTOUT": {"company":"AdKernel","service":"AdKernel","category":"consent","description":"Stores the visitor's AdKernel advertising opt-out choice.","consent_burden":"minimal","docs_url":"https://adkernel.com/privacy-policy/"},
     "APCookieOptOut": {"company":"AsiaPac Net Media","service":"APHub","category":"consent","description":"Stores the APHub advertising opt-out marker.","consent_burden":"minimal","docs_url":"https://www.aphub.ai/policy/privacy-policy-i.html"},
@@ -301,6 +301,7 @@
     "monsido-consent.com": {"company":"Acquia","service":"Web Governance / Monsido Consent Manager","category":"consent","consent_burden":"minimal","note":"Acquia documents monsido-consent.com/v1/mcm.js as the standalone Consent Manager script; loading the full Web Governance script is not required for this setup. A request alone does not establish granted consent or deployment of the separate analytics features.","docs_url":"https://docs.acquia.com/web-governance/using-google-tag-manager-web-governance"},
     "myprivacy.my.onetrust.eu": {"company":"OneTrust","service":"OneTrust CMP (EU)","category":"consent","consent_burden":"minimal","note":"OneTrust EU preference-center host","docs_url":"https://www.onetrust.com/privacy-notice/"},
     "opencmp.net": {"company":"ShowHeroes SE","service":"OpenCMP","category":"consent","consent_burden":"minimal","note":"OpenCMP's AMP integration uses amp.opencmp.net for consent checks and cdn.opencmp.net for the consent prompt. Loading these endpoints does not establish the visitor's decision.","docs_url":"https://traffective.com/en/data-protection/"},
+    "opt.kuponacdn.de": {"company":"KUPONA","service":"KUPONA opt-out","category":"consent","consent_burden":"minimal","docs_url":"https://www.kupona.de/dsgvo/#datenschutzerklaerung","note":"KUPONA privacy-choice service storing network or advertiser opt-out markers; a request alone does not establish the visitor’s current choice."},
     "oray-zcmp.maillist-manage.eu": {"company":"Zoho","service":"Zoho CMP (Campaigns)","category":"consent","consent_burden":"minimal","note":"Zoho Campaigns consent endpoint on Zoho EU infrastructure","docs_url":"https://www.zoho.com/privacy.html"},
     "orejime.empreintedigitale.fr": {"company":"Orejime","service":"Orejime Consent Manager","category":"consent","consent_burden":"minimal","docs_url":"https://github.com/empreinte-digitale/orejime"},
     "permissor.it": {"company":"Deverso Srl","service":"Permissor","category":"consent","consent_burden":"minimal","note":"Hosts Permissor consent-banner loaders under app.permissor.it/loaders/. The banner manages visitor cookie choices for the configured site.","docs_url":"https://permissor.it/help/faq"},
