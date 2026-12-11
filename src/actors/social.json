@@ -1,7 +1,7 @@
 {
   "category": "social",
   "description": "Social media embeds, sharing widgets, social login, social plugins",
-  "stats": { "cookies": 73, "domains": 276, "companies": 151 },
+  "stats": { "cookies": 73, "domains": 277, "companies": 152 },
   "cookies": {
     "APISID": {"company":"Google","service":"Google Accounts","category":"social","description":"Google API session identifier for authenticating YouTube embeds and Google integrations","consent_burden":"contested","lifetime":"2 years","docs_url":"https://policies.google.com/technologies/cookies"},
     "GPS": {"company":"Google","service":"YouTube","category":"social","description":"YouTube GPS cookie for recording geolocation data on mobile devices viewing embedded videos","consent_burden":"required","lifetime":"30 minutes","docs_url":"https://policies.google.com/technologies/cookies"},
@@ -104,6 +104,7 @@
     "badge.capterra.com": {"company":"Capterra (Gartner)","service":"Capterra Review Badge","category":"social","consent_burden":"contested","docs_url":"https://www.capterra.com/privacy-policy/"},
     "bandcamp.com": {"company":"Bandcamp","service":"Bandcamp Music Embed","category":"social","consent_burden":"contested","docs_url":"https://bandcamp.com/privacy"},
     "beehiiv.com": {"company":"beehiiv","service":"beehiiv Newsletter","category":"social","consent_burden":"contested","docs_url":"https://www.beehiiv.com/privacy"},
+    "begenuin.com": {"company":"Genuin Inc","service":"Genuin","category":"social","consent_burden":"required","note":"Embeddable Genuin video and community services. Optional advertising and analytics depend on integration settings.","docs_url":"https://begenuin.com/privacy"},
     "behold.so": {"company":"Behold","service":"Behold Instagram Feed Widget","category":"social","consent_burden":"contested","note":"The widget guide loads w.behold.so/widget.js to display an authorized Instagram feed. Delivery of widget code is distinct from completing account authorization or interacting with a post.","docs_url":"https://behold.so/docs/widget/"},
     "blogger.com": {"company":"Google","service":"Blogger Platform","category":"social","consent_burden":"required","docs_url":"https://policies.google.com/privacy"},
     "boosteroid.com": {"company":"Boosteroid","service":"Boosteroid Cloud Gaming","category":"social","consent_burden":"contested","docs_url":"https://boosteroid.com/privacy-policy"},
