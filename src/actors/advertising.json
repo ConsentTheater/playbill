@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1790, "domains": 2416, "companies": 1729 },
+  "stats": { "cookies": 1791, "domains": 2416, "companies": 1730 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -654,6 +654,7 @@
     "buyeruid": {"company":"Axel Springer Tech","service":"ASX Adserver","category":"advertising","description":"ASX Adserver cookie declared for personalised advertising.","consent_burden":"required_strict","docs_url":"https://ads.adsrv.as/privacy"},
     "bwin_aff_*": {"company":"Entain","service":"Bwin Affiliate","category":"advertising","description":"Bwin gambling affiliate cookie for player acquisition tracking and revenue share attribution","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://www.bwin.com/en/p/privacy-policy"},
     "c": {"company":"Bidswitch","service":"Bidswitch","category":"advertising","description":"Bidswitch cookie sync identifier enabling cross-DSP audience matching in programmatic auctions","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.bidswitch.com/privacy-policy/"},
+    "cX_partner": {"company":"Piano","service":"Piano Audience","category":"advertising","consent_burden":"required","description":"Legacy cookie used to limit sync requests; now deprecated and removed when a page is entered.","docs_url":"https://docs.piano.io/en/subscriptions/audience-cookies"},
     "cadreon_*": {"company":"IPG","service":"Cadreon Programmatic","category":"advertising","description":"Cadreon programmatic buying platform cookie for audience targeting across IPG campaigns","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://kinesso.com/privacy-policy/"},
     "caf": {"company":"Smartclip","service":"SmartX","category":"advertising","description":"Smartclip ad-delivery cookie for campaign, line-item, publisher, site or creative frequency capping.","consent_burden":"required","docs_url":"https://privacy-portal.smartclip.net/en/privacy-policy"},
     "cafc": {"company":"Epom","service":"Epom","category":"advertising","description":"Epom cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://epom.com/privacy-policy","note":"Epom advertising-service declaration; no cookie payload or universal expiry is inferred from its name."},

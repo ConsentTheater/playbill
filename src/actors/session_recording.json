@@ -1,7 +1,7 @@
 {
   "category": "session_recording",
   "description": "Heatmaps, session replays, screen recording, click tracking, scroll tracking",
-  "stats": { "cookies": 75, "domains": 108, "companies": 59 },
+  "stats": { "cookies": 76, "domains": 108, "companies": 59 },
   "cookies": {
     "ANONCHK": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Indicates whether MUID is transferred to ANID, used for advertising purposes by Microsoft","consent_burden":"contested","lifetime":"10 minutes","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "CLID": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Identifies the first time Clarity saw this user on any site using Clarity","consent_burden":"contested","lifetime":"1 year","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
@@ -24,6 +24,7 @@
     "_cs_ex": {"company":"Contentsquare","service":"Contentsquare","category":"session_recording","description":"Contentsquare exclusion cookie marking users who opted out of session recording","consent_burden":"minimal","lifetime":"30 days","docs_url":"https://docs.contentsquare.com/en/web/cookies/"},
     "_cs_id": {"company":"Contentsquare","service":"Contentsquare","category":"session_recording","description":"Contentsquare visitor identifier cookie for session replay and UX analytics","consent_burden":"contested","lifetime":"13 months","docs_url":"https://docs.contentsquare.com/en/web/cookies/"},
     "_cs_mk_aa": {"company":"Contentsquare","service":"Contentsquare","category":"session_recording","description":"Contentsquare Adobe Analytics integration cookie for cross-platform analytics correlation","consent_burden":"contested","lifetime":"session","docs_url":"https://docs.contentsquare.com/en/web/cookies/"},
+    "_cs_rl_*": {"company":"Contentsquare","service":"Contentsquare Product Analytics","category":"session_recording","consent_burden":"required_strict","description":"Stores replay links when a Contentsquare integration requires them; recording must be enabled separately.","lifetime":"365 days","pattern":true,"docs_url":"https://docs.contentsquare.com/en/web/cookies/"},
     "_cs_s": {"company":"Contentsquare","service":"Contentsquare","category":"session_recording","description":"Contentsquare session cookie for grouping page views into sessions for analysis","consent_burden":"contested","lifetime":"30 minutes","docs_url":"https://docs.contentsquare.com/en/web/cookies/"},
     "_dd_replay_*": {"company":"Datadog","service":"Datadog Session Replay","category":"session_recording","description":"Datadog session replay cookie — infrastructure monitoring tool recording browser sessions including DOM mutations and user interactions","consent_burden":"required_strict","pattern":true,"lifetime":"session","docs_url":"https://www.datadoghq.com/legal/privacy/"},
     "_gcl_gs": {"company":"Google","service":"Google Optimize","category":"session_recording","description":"Google Optimize session experiment cookie for maintaining A/B test variation assignment during a session","consent_burden":"contested","lifetime":"session","docs_url":"https://developers.google.com/optimize"},
