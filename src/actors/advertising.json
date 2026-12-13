@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1811, "domains": 2416, "companies": 1735 },
+  "stats": { "cookies": 1812, "domains": 2416, "companies": 1736 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1791,6 +1791,7 @@
     "yieldads_session": {"company":"Interactive Performance","service":"Interactive Performance","category":"advertising","description":"Interactive Performance cookie declared for personalised advertising.","consent_burden":"required_strict","docs_url":"https://interactiveperformance.de/kontakt/datenschutz/"},
     "yieldlab_*": {"company":"Yieldlab","service":"Yieldlab","category":"advertising","description":"Yieldlab programmatic advertising cookie for real-time bidding and ad personalization","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.yieldlab.de/en/privacy/"},
     "yieldmo_id": {"company":"YieldMo","service":"YieldMo","category":"advertising","description":"YieldMo visitor identifier for attention-based ad format delivery and optimization","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.yieldmo.com/privacy-policy/"},
+    "ym_adclick": {"company":"YR Menu","service":"YR Menu","category":"advertising","consent_burden":"required","description":"Stores an ad click identifier to attribute later sign-ups to the campaign.","lifetime":"90 days from click","docs_url":"https://www.yrmenu.com/cookies"},
     "ym_uid": {"company":"Yieldmo","service":"Yieldmo","category":"advertising","description":"Yieldmo unique user identifier for attention-based ad optimization and cross-site measurement","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.yieldmo.com/privacy-policy/"},
     "yoc_*": {"company":"YOC","service":"YOC VIS.X","category":"advertising","description":"YOC VIS.X programmatic trading platform cookie for high-impact ad formats and viewability tracking","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://yoc.com/privacy/"},
     "ysl_tracking_*": {"company":"Kering","service":"Saint Laurent Tracking","category":"advertising","description":"Saint Laurent luxury retargeting cookie for fashion product interest tracking","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://www.ysl.com/privacy-policy"},
