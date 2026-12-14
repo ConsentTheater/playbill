@@ -1,7 +1,7 @@
 {
   "category": "tag_manager",
   "description": "Tag management systems — container scripts that load other trackers",
-  "stats": { "cookies": 10, "domains": 43, "companies": 30 },
+  "stats": { "cookies": 11, "domains": 43, "companies": 31 },
   "cookies": {
     "_dc_gtm_*": {"company":"Google","service":"Google Tag Manager","category":"tag_manager","description":"Throttles request rate for Google Tag Manager container loading","consent_burden":"contested","pattern":true,"lifetime":"1 minute","docs_url":"https://developers.google.com/tag-platform/tag-manager/web"},
     "_zaius_*": {"company":"Optimizely (Zaius)","service":"Zaius CDP","category":"tag_manager","description":"Zaius/Optimizely Data Platform cookie for B2C customer data collection and tag management","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.optimizely.com/legal/privacy-policy/"},
@@ -12,7 +12,8 @@
     "tdjs_*": {"company":"Treasure Data","service":"Treasure Data JS SDK","category":"tag_manager","description":"Treasure Data CDP JavaScript SDK cookie for event collection and visitor identification","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.treasuredata.com/privacy/"},
     "tt_tealium_ct": {"company":"Tealium","service":"Tealium iQ","category":"tag_manager","description":"Tealium connection type cookie for tag management load rules","consent_burden":"contested","lifetime":"session","docs_url":"https://docs.tealium.com/platforms/javascript/cookie-definitions/"},
     "utag_main": {"company":"Tealium","service":"Tealium iQ","category":"tag_manager","description":"Primary Tealium visitor session cookie containing session ID and visit count","consent_burden":"required","lifetime":"1 year","docs_url":"https://docs.tealium.com/platforms/javascript/cookie-definitions/"},
-    "utag_main_*": {"company":"Tealium","service":"Tealium iQ","category":"tag_manager","description":"Extended Tealium session data used for tag firing conditions and visitor stitching","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://docs.tealium.com/platforms/javascript/cookie-definitions/"}
+    "utag_main_*": {"company":"Tealium","service":"Tealium iQ","category":"tag_manager","description":"Extended Tealium session data used for tag firing conditions and visitor stitching","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://docs.tealium.com/platforms/javascript/cookie-definitions/"},
+    "wt_r": {"company":"Mapp","service":"Mapp Intelligence","category":"tag_manager","consent_burden":"required","description":"Temporarily suppresses requests to Mapp Tag Integration.","lifetime":"5 minutes","docs_url":"https://docs.mapp.com/docs/which-cookies-are-set-by-mapp-intelligence"}
   },
   "domains": {
     "adobedtm.com": {"company":"Adobe","service":"Adobe Experience Platform Tags","category":"tag_manager","consent_burden":"contested","docs_url":"https://experienceleague.adobe.com/en/docs/experience-platform/tags/publish/hosts/managed-by-adobe-host","note":"Parent of assets.adobedtm.com, the documented CDN for Adobe-managed tag library builds. Consent burden depends on the tags deployed."},

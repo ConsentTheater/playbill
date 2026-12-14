@@ -1,7 +1,7 @@
 {
   "category": "fingerprinting",
   "description": "Browser fingerprinting, device identification, cross-device tracking",
-  "stats": { "cookies": 61, "domains": 147, "companies": 94 },
+  "stats": { "cookies": 61, "domains": 148, "companies": 94 },
   "cookies": {
     "TDID_v2": {"company":"The Trade Desk","service":"The Trade Desk Unified ID 2.0","category":"fingerprinting","description":"The Trade Desk UID2 cookie for cookieless identity resolution using hashed email addresses","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.thetradedesk.com/general/privacy"},
     "_1p_uid": {"company":"1plusX (Triton Digital)","service":"1plusX First-Party ID","category":"fingerprinting","description":"1plusX first-party data platform cookie for predictive audience identity resolution without cookies","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.1plusx.com/privacy-policy/"},
@@ -156,6 +156,7 @@
     "cdn.zapper.xyz": {"company":"Zapper","service":"Zapper DeFi Portfolio Tracking","category":"fingerprinting","consent_burden":"required_strict","note":"DeFi portfolio tracker — monitors wallet balances, transaction history, and DeFi positions across chains. Creates comprehensive financial profiles from blockchain data linked to web sessions.","docs_url":"https://zapper.xyz/privacy"},
     "cdn.zerion.io": {"company":"Zerion","service":"Zerion DeFi Tracking","category":"fingerprinting","consent_burden":"required_strict","note":"DeFi portfolio manager — monitors wallet transactions, token balances, and protocol interactions across multiple chains, building comprehensive financial profiles","docs_url":"https://zerion.io/privacy"},
     "challenge.okx.com": {"company":"OKX","service":"OKX Device Verification","category":"fingerprinting","consent_burden":"required_strict","note":"OKX exchange challenge endpoint using device fingerprinting for account security verification","docs_url":"https://www.okx.com/privacy"},
+    "cloud.51degrees.com": {"company":"51Degrees","service":"51Degrees RTD Device Detection","category":"fingerprinting","consent_burden":"required_strict","note":"Delivers configured 51Degrees Cloud device-detection JavaScript for Prebid RTD. It enriches device attributes and can supply configured 51Did signals; this domain match alone does not establish a unique visitor profile.","docs_url":"https://docs.prebid.org/dev-docs/modules/51DegreesRtdProvider.html"},
     "collector.gemini.com": {"company":"Gemini Trust","service":"Gemini Device Collector","category":"fingerprinting","consent_burden":"required_strict","note":"Gemini exchange device data collector for regulatory compliance and fraud detection fingerprinting","docs_url":"https://www.gemini.com/legal/privacy-policy"},
     "connect.id5.io": {"company":"ID5","service":"ID5 Universal ID","category":"fingerprinting","consent_burden":"required_strict","docs_url":"https://id5.io/privacy"},
     "device.binance.com": {"company":"Binance","service":"Binance Device Fingerprint","category":"fingerprinting","consent_burden":"required_strict","note":"Binance device fingerprinting endpoint for exchange security and cross-device identity verification","docs_url":"https://www.binance.com/en/privacy"},

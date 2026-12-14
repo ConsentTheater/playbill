@@ -3,6 +3,12 @@ import { loadPlaybill, matchCookie, matchDomain } from '../src/index.js';
 
 const db = loadPlaybill('full');
 
+it('does not attribute generic preferences or tokens to SearXNG by name alone', () => {
+  for (const name of ['theme', 'method', 'categories', 'hotkeys', 'safesearch', 'tokens']) {
+    expect(matchCookie(db, name)).toBeNull();
+  }
+});
+
 it.each([
   ['__Host-ghlw', 'GitHub'],
   ['__Secure-ghost-admin-device', 'Ghost Foundation Ltd'],
