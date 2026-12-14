@@ -7,19 +7,53 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-14
+
+### Highlights
+
+The full catalogue now contains **17,372 entries** (9,523 cookie signatures
+and 7,849 domains) across 4,629 companies. Since v0.11.0, Playbill has added
+5,172 cookie signatures and 953 domains without removing any keys. The new
+cookie signatures include 4,865 exact names and 307 wildcard families.
+
+The public API, matcher implementation and Node.js requirement are unchanged.
+
 ### Added
 
-- 799 cookie signatures and the `pagent.ai` SDK domain across four further
-  Week 49 catalogue batches. Wildcard families count as one signature each.
-- Authentication, application, consent, analytics and security coverage for
-  enterprise platforms, hosted services and browser integrations.
-- Regression checks for AWS cookie shards, consent-state signatures,
-  application-cookie ownership, wildcard boundaries and the pagent SDK host.
+- 2,448 functional and 652 security cookie signatures covering sign-in,
+  checkout, surveys and application preferences across services including
+  SAP, Microsoft, Lucid, Stripe and SurveyMonkey.
+- 389 consent cookie signatures, including `wp_consent_consented_services`
+  for per-service choices in the WordPress Consent API, and three consent
+  domains including `cockpit.legal`.
+- 724 advertising cookie signatures and 575 advertising domains for bidding,
+  identifier synchronization and ad delivery, including Nexx360, Epom,
+  AdDefend and Prebid integrations.
+- 691 analytics cookie signatures and 183 measurement domains, including
+  Mapp, Zoho PageSense and Daisycon. For 80 hosts, the script served at
+  `/trck/etms/eatms.js` identifies easy.MARKETING as the tracking software
+  provider, not the domain owner.
+- 263 marketing cookie signatures and 20 marketing domains, including Poptin,
+  Retail Rocket and the `pagent.ai` experiment SDK.
+- Four session recording cookie signatures for SessionCam and Contentsquare,
+  plus the `wt_r` cookie for Mapp tag management.
+- 153 functional domains, ten `data_leak` request hosts, seven security
+  domains, `cloud.51degrees.com` for device detection and `begenuin.com`
+  for embedded video and community features.
 
 ### Fixed
 
-- CHEQ records share one company name and link to the current cookie policy.
-  Corrected the documented `_cq_duid` and `_cq_suid` lifetimes.
+- CHEQ records now use the same company name, CHEQ AI Technologies. Updated
+  the cookie policy links and clarified that `greencolumnart.com` delivers
+  CHEQ tags and collects requests.
+- Corrected CHEQ cookie lifetimes: `_cq_suid` lasts for the browser session.
+  `_cq_duid` lasts three months on older APIs and one year on API v4 or later.
+
+### Acknowledgements
+
+Thanks to **Pasi R.** ([@PasiRuo](https://codeberg.org/PasiRuo)) for documenting
+67 hosts and one consent cookie observed on German websites and contributing
+regression tests in [#33](https://codeberg.org/ConsentTheater/playbill/pulls/33).
 
 ## [0.11.0] - 2026-11-29
 
@@ -736,7 +770,8 @@ returns whatever shape your UI expects.
 
 - Initial public release.
 
-[Unreleased]: https://codeberg.org/ConsentTheater/playbill/compare/v0.11.0...HEAD
+[Unreleased]: https://codeberg.org/ConsentTheater/playbill/compare/v0.12.0...HEAD
+[0.12.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.12.0
 [0.11.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.11.0
 [0.10.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.10.0
 [0.9.0]: https://codeberg.org/ConsentTheater/playbill/releases/tag/v0.9.0
