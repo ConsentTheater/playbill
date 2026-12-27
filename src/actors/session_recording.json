@@ -1,7 +1,7 @@
 {
   "category": "session_recording",
   "description": "Heatmaps, session replays, screen recording, click tracking, scroll tracking",
-  "stats": { "cookies": 79, "domains": 118, "companies": 60 },
+  "stats": { "cookies": 79, "domains": 121, "companies": 60 },
   "cookies": {
     "ANONCHK": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Indicates whether MUID is transferred to ANID, used for advertising purposes by Microsoft","consent_burden":"contested","lifetime":"10 minutes","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "CLID": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Identifies the first time Clarity saw this user on any site using Clarity","consent_burden":"contested","lifetime":"1 year","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
@@ -161,6 +161,8 @@
     "cdnflow.co": {"company":"Reactflow","service":"Reactflow session replay","category":"session_recording","consent_burden":"required","note":"Delivers the Reactflow recorder for session replay and heatmaps. A domain match identifies recorder delivery, not whether a particular session was recorded.","docs_url":"https://reactflow.com/privacy"},
     "clarity.ms": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","consent_burden":"contested","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "d10lpsik1i8c69.cloudfront.net": {"company":"Lucky Orange","service":"Lucky Orange","category":"session_recording","consent_burden":"contested","docs_url":"https://www.luckyorange.com/privacy.php"},
+    "dev-emitter.fullsession.io": {"company":"FullSession","service":"FullSession Web Recorder","category":"session_recording","consent_burden":"required","docs_url":"https://docs.fullsession.io/installing-the-tracker","note":"Serves the documented development and staging browser session recorder at /RTSessions-dev.js."},
+    "emitter.fullsession.io": {"company":"FullSession","service":"FullSession Web Recorder","category":"session_recording","consent_burden":"required","docs_url":"https://docs.fullsession.io/installing-the-tracker","note":"Serves the production browser session recorder at /RTSessions.js."},
     "eu.posthog.com": {"company":"PostHog","service":"PostHog EU Cloud","category":"session_recording","consent_burden":"contested","docs_url":"https://posthog.com/privacy"},
     "fullstory.com": {"company":"FullStory","service":"FullStory","category":"session_recording","consent_burden":"contested","docs_url":"https://www.fullstory.com/legal/privacy-policy/"},
     "heapanalytics.com": {"company":"Contentsquare","service":"Heap Analytics","category":"session_recording","consent_burden":"contested","docs_url":"https://www.heap.io/privacy"},
@@ -180,6 +182,7 @@
     "openreplay.com": {"company":"OpenReplay","service":"OpenReplay Cloud Session Replay","category":"session_recording","consent_burden":"contested","docs_url":"https://docs.openreplay.com/en/sdk/constructor/","note":"The cloud tracker sends events to api.openreplay.com/ingest by default. Self-hosted deployments can use a different ingest domain."},
     "plerdy.com": {"company":"Plerdy","service":"Plerdy heatmaps and session replay","category":"session_recording","consent_burden":"required","docs_url":"https://www.plerdy.com/gdpr-plerdy/","note":"Website heatmaps, session replay, pop-ups, A/B testing and event tracking on commerce sites. Vendor policy documents the data processed through these tools and describes its own consent pop-ups for collecting data."},
     "quantummetric.com": {"company":"Quantum Metric","service":"Quantum Metric Experience Analytics","category":"session_recording","consent_burden":"required","note":"The supplier provides experience analytics and session replay, with browser code distributed from cdn.quantummetric.com and dedicated ingestion hosts. Capture and replay depend on deployment settings; a resource request alone does not establish that a visitor session was recorded.","docs_url":"https://www.quantummetric.com/platform/session-replay"},
+    "r.logrocket.com": {"company":"LogRocket","service":"LogRocket Session Replay","category":"session_recording","consent_burden":"required_strict","docs_url":"https://docs.logrocket.com/docs/proxying-traffic-through-your-own-domain","note":"Receives browser session data from the LogRocket SDK."},
     "rec.smartlook.com": {"company":"Smartlook (Cisco)","service":"Smartlook Recording Endpoint","category":"session_recording","consent_burden":"required","docs_url":"https://www.smartlook.com/privacy-policy/"},
     "recorder.mouseflow.com": {"company":"Mouseflow","service":"Mouseflow Recorder","category":"session_recording","consent_burden":"required","docs_url":"https://mouseflow.com/privacy/"},
     "rs.fullstory.com": {"company":"FullStory","service":"FullStory","category":"session_recording","consent_burden":"contested","docs_url":"https://www.fullstory.com/legal/privacy-policy/"},
