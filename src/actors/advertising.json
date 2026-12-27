@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1816, "domains": 2416, "companies": 1738 },
+  "stats": { "cookies": 1816, "domains": 2418, "companies": 1740 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -2572,6 +2572,7 @@
     "cdn.tabmo.io": {"company":"TabMo","service":"TabMo Hawk Platform","category":"advertising","consent_burden":"required_strict","docs_url":"https://tabmo.io/privacy-policy/"},
     "cdn.taboola.com": {"company":"Taboola","service":"Taboola CDN","category":"advertising","consent_burden":"required_strict","docs_url":"https://www.taboola.com/policies/privacy-policy"},
     "cdn.taboola.com/libtrc": {"company":"Taboola","service":"Taboola Loader","category":"advertising","consent_burden":"required_strict","docs_url":"https://www.taboola.com/policies/privacy-policy"},
+    "cdn.tapioni.com": {"company":"AdSpyglass","service":"AdSpyglass Banner Script","category":"advertising","consent_burden":"required_strict","docs_url":"https://github.com/GoogleChrome/ip-protection/blob/8397d6797ff507204e97439e4e08027af31ac7a3/Masked-Domain-List.md#L898","note":"Serves /v2-banner.js, which injects ad-network code into publisher pages."},
     "cdn.tapjoy.com": {"company":"Tapjoy","service":"Tapjoy SDK","category":"advertising","consent_burden":"required_strict","docs_url":"https://www.tapjoy.com/legal/players/privacy-policy/"},
     "cdn.targetsmart.com": {"company":"TargetSmart","service":"TargetSmart Political Data","category":"advertising","consent_burden":"required_strict","note":"Political data and targeting — enriches voter files with consumer data, social media activity, and issue positions to enable hyper-targeted political advertising campaigns","docs_url":"https://targetsmart.com/privacy-policy/"},
     "cdn.tenjin.com": {"company":"Tenjin","service":"Tenjin Attribution","category":"advertising","consent_burden":"required","docs_url":"https://www.tenjin.com/privacy/"},
@@ -2981,6 +2982,7 @@
     "js.pbsadverxo.com": {"company":"Adverxo","service":"Adverxo Exchange","category":"advertising","consent_burden":"required_strict","note":"Advertising auction host configured for the adverxo alias of the Adverxo Prebid.js adapter.","docs_url":"https://docs.prebid.org/dev-docs/bidders/adverxo.html"},
     "js.ssp.cadent.com": {"company":"Cadent","service":"Cadent Aperture MX","category":"advertising","consent_burden":"required_strict","note":"Delivers the Cadent Aperture MX outstream renderer and browser synchronization resource used by its Prebid.js adapter.","docs_url":"https://docs.prebid.org/dev-docs/bidders/cadent_aperture_mx.html"},
     "js.tncid.app": {"company":"The Newco","service":"TNCID","category":"advertising","consent_burden":"required_strict","note":"TNCID identity endpoint used by its Prebid.js User ID integration. Identifier creation, refresh and forwarding depend on the enabled integration and its configuration.","docs_url":"https://docs.prebid.org/dev-docs/modules/userid-submodules/tncIdSystem.html"},
+    "jsc.adskeeper.com": {"company":"AdsKeeper","service":"AdsKeeper Publisher Widget","category":"advertising","consent_burden":"required_strict","docs_url":"https://github.com/GoogleChrome/ip-protection/blob/8397d6797ff507204e97439e4e08027af31ac7a3/Masked-Domain-List.md#L893","note":"Delivers the site-specific head script for AdsKeeper publisher ad widgets."},
     "jsc.mgid.com": {"company":"MGID","service":"MGID JavaScript","category":"advertising","consent_burden":"required_strict","docs_url":"https://www.mgid.com/privacy-policy"},
     "juicyads.com": {"company":"Tiger Media Inc.","service":"JuicyAds Advertising Network","category":"advertising","consent_burden":"contested","note":"The vendor policy describes browser and page information received for ad delivery, fraud prevention and aggregated reporting on publisher sites. It states that the network does not use publisher-site storage for behavioral profiling or cross-site tracking, while allowing limited security storage. These are vendor policy statements, not proof of observed runtime behavior.","docs_url":"https://www.juicyads.com/privacy/"},
     "junip.co": {"company":"Junip","service":"Junip Reviews","category":"advertising","consent_burden":"contested","docs_url":"https://junip.co/privacy-policy"},
