@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1831, "domains": 2427, "companies": 1745 },
+  "stats": { "cookies": 1832, "domains": 2427, "companies": 1746 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1329,6 +1329,7 @@
     "novatiq_*": {"company":"Novatiq","service":"Novatiq Hyper ID","category":"advertising","description":"Stores telco-verified identity signals for privacy-safe audience verification","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://novatiq.com/privacy-policy/"},
     "ntvContent*": {"company":"Nativo","service":"Nativo Native Ads","category":"advertising","description":"Nativo native advertising cookie for in-feed ad delivery and performance tracking","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://www.nativo.com/privacy-policy"},
     "nudgify_*": {"company":"Nudgify","service":"Nudgify Social Proof","category":"advertising","description":"Nudgify social proof and urgency nudge widget cookie tracking notification impressions","consent_burden":"contested","pattern":true,"lifetime":"30 days","docs_url":"https://www.nudgify.com/privacy-policy/"},
+    "nxtck-identity-mgmt": {"company":"Nextperf","service":"Nextperf retargeting","category":"advertising","consent_burden":"required","docs_url":"https://www.decathlon.fr/lp/i/cookie-policy","description":"Supports retargeting on external websites based on prior visits and purchases on Decathlon France."},
     "ob_click_id": {"company":"Outbrain","service":"Outbrain Native Ads","category":"advertising","description":"Outbrain click identifier cookie for native ad click attribution and conversion tracking","consent_burden":"required_strict","lifetime":"90 days","docs_url":"https://www.outbrain.com/legal/privacy/"},
     "obsessionid-*": {"company":"Outbrain","service":"Outbrain","category":"advertising","consent_burden":"required_strict","description":"This cookie stores a unique identifier of the session so that we don’t show only the same recommendations on the same session","pattern":true,"lifetime":"30 minutes","docs_url":"https://www.outbrain.com/privacy/"},
     "obuid": {"company":"Outbrain","service":"Outbrain","category":"advertising","description":"Outbrain unique user identifier for content recommendation and native advertising targeting","consent_burden":"required","lifetime":"3 months","docs_url":"https://www.outbrain.com/privacy/"},

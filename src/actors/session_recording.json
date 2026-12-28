@@ -1,7 +1,7 @@
 {
   "category": "session_recording",
   "description": "Heatmaps, session replays, screen recording, click tracking, scroll tracking",
-  "stats": { "cookies": 79, "domains": 121, "companies": 60 },
+  "stats": { "cookies": 79, "domains": 122, "companies": 61 },
   "cookies": {
     "ANONCHK": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Indicates whether MUID is transferred to ANID, used for advertising purposes by Microsoft","consent_burden":"contested","lifetime":"10 minutes","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "CLID": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Identifies the first time Clarity saw this user on any site using Clarity","consent_burden":"contested","lifetime":"1 year","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
@@ -169,6 +169,7 @@
     "hn.inspectlet.com": {"company":"Inspectlet","service":"Inspectlet","category":"session_recording","consent_burden":"contested","docs_url":"https://www.inspectlet.com/legal"},
     "hotjar.io": {"company":"Contentsquare","service":"Hotjar","category":"session_recording","consent_burden":"contested","docs_url":"https://help.hotjar.com/hc/en-us/articles/36820026388881-Content-Security-Policies","note":"Hotjar documents this domain family in connect-src for its data collection. Burden matches existing Hotjar ingestion hosts."},
     "in.hotjar.com": {"company":"Contentsquare","service":"Hotjar Data Ingestion","category":"session_recording","consent_burden":"contested","docs_url":"https://help.hotjar.com/hc/en-us/articles/36819973371409-Cookies-Set-by-the-Hotjar-Tracking-Code"},
+    "ingest.getuserproof.com": {"company":"UserProof","service":"UserProof Session Replay","category":"session_recording","consent_burden":"required","docs_url":"https://getuserproof.com/csp-checker","note":"Serves the browser recorder script and receives data from recorded site visits."},
     "insights.hotjar.com": {"company":"Contentsquare","service":"Hotjar Insights API","category":"session_recording","consent_burden":"contested","docs_url":"https://help.hotjar.com/hc/en-us/articles/36819973371409-Cookies-Set-by-the-Hotjar-Tracking-Code"},
     "js-agent.newrelic.com/replay": {"company":"New Relic","service":"New Relic Browser Replay","category":"session_recording","consent_burden":"required_strict","docs_url":"https://newrelic.com/termsandconditions/privacy"},
     "js.userpilot.io": {"company":"Userpilot","service":"Userpilot SDK","category":"session_recording","consent_burden":"required","docs_url":"https://userpilot.com/privacy-policy/"},
