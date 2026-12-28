@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1970, "domains": 2433, "companies": 1805 },
+  "stats": { "cookies": 1971, "domains": 2433, "companies": 1806 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1041,6 +1041,7 @@
     "gwpVisits": {"company":"Wirtualna Polska","service":"Wirtualna Polska advertising","category":"advertising","consent_burden":"required","docs_url":"https://www.erste.pl/polityka-cookies","description":"Supports visitor profiling for Wirtualna Polska ad targeting."},
     "gx": {"company":"Decentralised Advertising","service":"GX","category":"advertising","description":"GX cookie declared for personalized advertising and audience profiles.","consent_burden":"required_strict","docs_url":"https://dahq.io/privacy-policy"},
     "gymshark_tracking_*": {"company":"Gymshark","service":"Gymshark Web Tracking","category":"advertising","description":"Gymshark fitness apparel retargeting cookie for product view and conversion tracking","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://www.gymshark.com/pages/privacy-notice"},
+    "h7_attribution": {"company":"Healthy7","service":"Healthy7 campaign attribution","category":"advertising","consent_burden":"required","docs_url":"https://www.healthy7.com/nl/cookies","description":"Remembers the referring ad or site so a later order can be attributed to it."},
     "h_zdbb": {"company":"Ziff Davis","service":"Ziff Davis","category":"advertising","description":"State used by Ziff Davis for advertising personalisation and content measurement.","consent_burden":"required_strict","docs_url":"https://www.ziffdavis.com/privacy-policy","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
     "hb_insticator_uid": {"company":"Insticator","service":"Insticator Content Engagement","category":"advertising","description":"Insticator header bidding user identifier for quiz/poll widget ad monetization","consent_burden":"required","lifetime":"1 year","docs_url":"https://www.insticator.com/privacy/"},
     "hb_pb_*": {"company":"Prebid.org","service":"Prebid Server","category":"advertising","description":"Prebid server-side header bidding cookie for auction state and bidder sync coordination","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://prebid.org/privacy-policy/"},
