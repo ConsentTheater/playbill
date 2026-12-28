@@ -1,7 +1,7 @@
 {
   "category": "tag_manager",
   "description": "Tag management systems — container scripts that load other trackers",
-  "stats": { "cookies": 11, "domains": 45, "companies": 31 },
+  "stats": { "cookies": 12, "domains": 45, "companies": 31 },
   "cookies": {
     "_dc_gtm_*": {"company":"Google","service":"Google Tag Manager","category":"tag_manager","description":"Throttles request rate for Google Tag Manager container loading","consent_burden":"contested","pattern":true,"lifetime":"1 minute","docs_url":"https://developers.google.com/tag-platform/tag-manager/web"},
     "_zaius_*": {"company":"Optimizely (Zaius)","service":"Zaius CDP","category":"tag_manager","description":"Zaius/Optimizely Data Platform cookie for B2C customer data collection and tag management","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.optimizely.com/legal/privacy-policy/"},
@@ -9,6 +9,7 @@
     "lytics_*": {"company":"Lytics","service":"Lytics CDP","category":"tag_manager","description":"Lytics CDP tag management cookie for real-time audience decisioning and tag orchestration","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.lytics.com/privacy/"},
     "mp_*_api_host_override": {"company":"mParticle","service":"mParticle SDK","category":"tag_manager","description":"mParticle API host override cookie for routing SDK calls through custom proxy endpoints","consent_burden":"contested","pattern":true,"lifetime":"session","docs_url":"https://docs.mparticle.com/developers/sdk/web/configuration/"},
     "rl_*": {"company":"RudderStack","service":"RudderStack SDK","category":"tag_manager","description":"RudderStack open-source CDP cookie storing anonymous ID, user traits, and session data for tag routing","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.rudderstack.com/privacy-policy/"},
+    "tCdebugLib": {"company":"Commanders Act","service":"TagCommander","category":"tag_manager","consent_burden":"minimal","docs_url":"https://www.3ds.com/cookies","description":"Enables TagCommander console logging for debugging."},
     "tdjs_*": {"company":"Treasure Data","service":"Treasure Data JS SDK","category":"tag_manager","description":"Treasure Data CDP JavaScript SDK cookie for event collection and visitor identification","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.treasuredata.com/privacy/"},
     "tt_tealium_ct": {"company":"Tealium","service":"Tealium iQ","category":"tag_manager","description":"Tealium connection type cookie for tag management load rules","consent_burden":"contested","lifetime":"session","docs_url":"https://docs.tealium.com/platforms/javascript/cookie-definitions/"},
     "utag_main": {"company":"Tealium","service":"Tealium iQ","category":"tag_manager","description":"Primary Tealium visitor session cookie containing session ID and visit count","consent_burden":"required","lifetime":"1 year","docs_url":"https://docs.tealium.com/platforms/javascript/cookie-definitions/"},
