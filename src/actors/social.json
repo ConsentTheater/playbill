@@ -1,7 +1,7 @@
 {
   "category": "social",
   "description": "Social media embeds, sharing widgets, social login, social plugins",
-  "stats": { "cookies": 73, "domains": 277, "companies": 152 },
+  "stats": { "cookies": 76, "domains": 277, "companies": 152 },
   "cookies": {
     "APISID": {"company":"Google","service":"Google Accounts","category":"social","description":"Google API session identifier for authenticating YouTube embeds and Google integrations","consent_burden":"contested","lifetime":"2 years","docs_url":"https://policies.google.com/technologies/cookies"},
     "GPS": {"company":"Google","service":"YouTube","category":"social","description":"YouTube GPS cookie for recording geolocation data on mobile devices viewing embedded videos","consent_burden":"required","lifetime":"30 minutes","docs_url":"https://policies.google.com/technologies/cookies"},
@@ -25,6 +25,9 @@
     "__Secure-ROLLOUT_TOKEN": {"company":"Google","service":"YouTube","category":"social","description":"YouTube feature rollout token cookie for A/B testing new player features on embedded content","consent_burden":"contested","lifetime":"180 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "__Secure-YEC": {"company":"Google","service":"YouTube","category":"social","description":"YouTube embedded content consent cookie storing viewer preferences for embedded players","consent_burden":"contested","lifetime":"13 months","docs_url":"https://policies.google.com/technologies/cookies"},
     "__at_*": {"company":"Oracle","service":"AddThis","category":"social","description":"AddThis social sharing widget tracking cookie for cross-site visitor profiling and interest-based targeting","consent_burden":"required_strict","pattern":true,"lifetime":"2 years","docs_url":"https://www.addthis.com/privacy"},
+    "__atrfs": {"company":"Oracle","service":"AddThis","category":"social","consent_burden":"contested","docs_url":"https://www.aviva.ie/about-and-support/cookie-policy/","description":"Supports the AddThis widget for sharing pages to social networks."},
+    "__atuvc": {"company":"Oracle","service":"AddThis","category":"social","consent_burden":"contested","docs_url":"https://www.aviva.ie/about-and-support/cookie-policy/","description":"Supports the AddThis sharing widget by storing an updated page share count."},
+    "__atuvs": {"company":"Oracle","service":"AddThis","category":"social","consent_burden":"contested","docs_url":"https://www.aviva.ie/about-and-support/cookie-policy/","description":"Supports the AddThis sharing widget by storing an updated page share count."},
     "__dcfduid": {"company":"Discord","service":"Discord","category":"social","description":"Discord device fingerprint UID cookie for identifying unique devices across sessions","consent_burden":"required","lifetime":"7 days","docs_url":"https://discord.com/privacy"},
     "__sdcfduid": {"company":"Discord","service":"Discord","category":"social","description":"Discord secure device fingerprint cookie for persistent device identification and abuse prevention","consent_burden":"required","lifetime":"1 year","docs_url":"https://discord.com/privacy"},
     "_mastodon_session": {"company":"Mastodon","service":"Mastodon","category":"social","description":"Mastodon federated social network session cookie for authenticated user state","consent_burden":"minimal","lifetime":"session","docs_url":"https://joinmastodon.org/privacy"},
