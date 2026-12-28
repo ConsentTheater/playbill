@@ -1,7 +1,7 @@
 {
   "category": "session_recording",
   "description": "Heatmaps, session replays, screen recording, click tracking, scroll tracking",
-  "stats": { "cookies": 82, "domains": 122, "companies": 61 },
+  "stats": { "cookies": 82, "domains": 124, "companies": 61 },
   "cookies": {
     "ANONCHK": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Indicates whether MUID is transferred to ANID, used for advertising purposes by Microsoft","consent_burden":"contested","lifetime":"10 minutes","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "CLID": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Identifies the first time Clarity saw this user on any site using Clarity","consent_burden":"contested","lifetime":"1 year","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
@@ -90,6 +90,7 @@
     "api.livesession.io": {"company":"LiveSession","service":"LiveSession API","category":"session_recording","consent_burden":"required","docs_url":"https://livesession.io/privacy-policy/"},
     "api.luckyorange.com": {"company":"Lucky Orange","service":"Lucky Orange API","category":"session_recording","consent_burden":"contested","docs_url":"https://www.luckyorange.com/privacy.php"},
     "api.mouseflow.com": {"company":"Mouseflow","service":"Mouseflow API","category":"session_recording","consent_burden":"required","docs_url":"https://mouseflow.com/privacy/"},
+    "api.sprig.com": {"company":"Sprig","service":"Sprig In-Product Surveys","category":"session_recording","consent_burden":"required","note":"The Sprig JavaScript SDK uses this browser connection origin for study configuration and related SDK requests. The connection alone does not establish that replay is active.","docs_url":"https://docs.sprig.com/docs/installation/introduction-web/web-javascript"},
     "app.browsee.io": {"company":"Browsee","service":"Browsee App","category":"session_recording","consent_burden":"required","docs_url":"https://www.browsee.io/privacy-policy"},
     "app.capturly.com": {"company":"Capturly","service":"Capturly App","category":"session_recording","consent_burden":"required","docs_url":"https://capturly.com/privacy-policy"},
     "app.fullsession.io": {"company":"FullSession","service":"FullSession App","category":"session_recording","consent_burden":"required","docs_url":"https://www.fullsession.io/privacy-policy"},
@@ -153,6 +154,7 @@
     "cdn.sprig.com": {"company":"Sprig","service":"Sprig In-Product Surveys","category":"session_recording","consent_burden":"required","note":"In-product survey and session replay tool — captures user sessions and triggers surveys based on behavior patterns","docs_url":"https://sprig.com/privacy-policy"},
     "cdn.usefathom.com": {"company":"Fathom Analytics","service":"Fathom Privacy Analytics","category":"session_recording","consent_burden":"minimal","note":"Privacy-focused analytics — no cookies, no session recording, GDPR-compliant by design. Listed for reference as a privacy-respecting alternative.","docs_url":"https://usefathom.com/privacy"},
     "cdn.userback.io": {"company":"Userback","service":"Userback Feedback Recording","category":"session_recording","consent_burden":"required","note":"User feedback tool with session recording — captures video recordings of user sessions alongside feedback submissions","docs_url":"https://www.userback.io/privacy"},
+    "cdn.userleap.com": {"company":"Sprig","service":"Sprig In-Product Surveys","category":"session_recording","consent_burden":"required","note":"Additional connection origin listed by Sprig for its browser SDK with Session Replay enabled.","docs_url":"https://docs.sprig.com/docs/installation/introduction-web/web-javascript"},
     "cdn.userpilot.io": {"company":"Userpilot","service":"Userpilot Session Recording","category":"session_recording","consent_burden":"required","docs_url":"https://userpilot.com/privacy-policy/"},
     "cdn.usertesting.com": {"company":"UserTesting","service":"UserTesting Recordings","category":"session_recording","consent_burden":"required","docs_url":"https://www.usertesting.com/privacy-center"},
     "cdn.uxcam.com": {"company":"UXCam","service":"UXCam Session Replay","category":"session_recording","consent_burden":"required","docs_url":"https://uxcam.com/privacy-policy"},
