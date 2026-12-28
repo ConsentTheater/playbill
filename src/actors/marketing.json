@@ -1,7 +1,7 @@
 {
   "category": "marketing",
   "description": "Email marketing, SMS, push notifications, CRM tracking, marketing automation, lead capture",
-  "stats": { "cookies": 940, "domains": 751, "companies": 702 },
+  "stats": { "cookies": 941, "domains": 751, "companies": 703 },
   "cookies": {
     "2c.dId": {"company":"Nosto","service":"Nosto","category":"marketing","consent_burden":"required","docs_url":"https://help.nosto.com/en/articles/1834555-nosto-cookie-summary","description":"Links Nosto shopper profiles across devices when cross-device personalization is enabled."},
     "2c.dc": {"company":"Nosto","service":"Nosto","category":"marketing","consent_burden":"required","docs_url":"https://help.nosto.com/en/articles/1834555-nosto-cookie-summary","description":"Records which Nosto promotional popups the visitor saw or minimized."},
@@ -569,6 +569,7 @@
     "mbox": {"company":"Adobe","service":"Adobe Audience Manager","category":"marketing","consent_burden":"required","description":"Adobe Target uses cookies to give website operators the ability to test which online content and offers are more relevant to visitors.","lifetime":"2 years","docs_url":"https://www.adobe.com/nl/privacy.html"},
     "mboxEdgeCluster": {"company":"Adobe","service":"Adobe Target","category":"marketing","consent_burden":"required","description":"Stores the Adobe edge-cluster location used to keep Target profiles in sync and route personalization requests.","docs_url":"https://experienceleague.adobe.com/en/docs/core-services/interface/data-collection/cookies/web-sdk","lifetime":"30 minutes","note":"Used by the Web SDK when Target migration is enabled; this routing cookie is not itself a cross-site visitor identifier."},
     "mc_*": {"company":"Mailchimp (Intuit)","service":"Mailchimp","category":"marketing","description":"Mailchimp email marketing cookie for subscriber identification and campaign attribution","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://mailchimp.com/legal/cookies/"},
+    "me_attr": {"company":"Mighty Elements","service":"Mighty Elements online store","category":"marketing","consent_burden":"required","docs_url":"https://mighty-elements.de/de/cookie-richtlinie","description":"Stores click identifiers and campaign information for attribution."},
     "messagesUtk": {"company":"HubSpot","service":"HubSpot Messages","category":"marketing","description":"HubSpot messages tracking cookie identifying visitors for live chat conversation history and lead capture","consent_burden":"required","lifetime":"13 months","docs_url":"https://knowledge.hubspot.com/reports/what-cookies-does-hubspot-set-in-a-visitor-s-browser"},
     "mg_click": {"company":"My Getaways","service":"My Getaways booking site","category":"marketing","consent_burden":"required","docs_url":"https://www.mygetaways.co.uk/info/cookies","description":"Stores the referring campaign or ad click for enquiry or booking attribution after marketing consent."},
     "mgefi_campagn": {"company":"Mgéfi","service":"Mgéfi health insurance website","category":"marketing","consent_burden":"required","docs_url":"https://www.mgefi.fr/gestion-des-cookies.html","description":"Identifies the referral source of a visitor who requests an insurance quote for campaign measurement."},

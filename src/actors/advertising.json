@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1864, "domains": 2433, "companies": 1760 },
+  "stats": { "cookies": 1865, "domains": 2433, "companies": 1761 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -688,6 +688,7 @@
     "brfc": {"company":"Epom","service":"Epom","category":"advertising","description":"Epom cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://epom.com/privacy-policy","note":"Epom advertising-service declaration; no cookie payload or universal expiry is inferred from its name."},
     "broadsign_*": {"company":"Broadsign","service":"Broadsign DOOH","category":"advertising","description":"Broadsign digital out-of-home advertising cookie for programmatic DOOH campaign tracking","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://broadsign.com/privacy-policy/"},
     "brsc": {"company":"Epom","service":"Epom","category":"advertising","description":"Epom cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://epom.com/privacy-policy","note":"Epom advertising-service declaration; no cookie payload or universal expiry is inferred from its name."},
+    "brsu": {"company":"Boursorama","service":"Boursorama websites","category":"advertising","consent_burden":"required","docs_url":"https://www.boursorama.com/aide/politique-cookies","description":"Recognizes a BoursoBank customer device to limit certain ads on the signed-out Boursorama portal."},
     "bs_mop": {"company":"MediaMath","service":"MediaMath","category":"advertising","consent_burden":"required","docs_url":"https://international.bt.com/cookies/english","description":"Stores advertiser identifiers and session data."},
     "bs_mop_u3s": {"company":"MediaMath","service":"MediaMath","category":"advertising","consent_burden":"required","docs_url":"https://international.bt.com/cookies/english","description":"Stores advertiser identifiers and session data."},
     "bsc": {"company":"Epom","service":"Epom","category":"advertising","description":"Epom cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://epom.com/privacy-policy","note":"Epom advertising-service declaration; no cookie payload or universal expiry is inferred from its name."},
