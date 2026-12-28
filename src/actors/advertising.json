@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1856, "domains": 2433, "companies": 1755 },
+  "stats": { "cookies": 1857, "domains": 2433, "companies": 1756 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1143,6 +1143,7 @@
     "mnvid_day_cap": {"company":"Media.net","service":"Media.net","category":"advertising","description":"State used by Media.net for limited-data ad selection and advertising measurement.","consent_burden":"required","docs_url":"https://www.media.net/privacy-policy/","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
     "mnvid_ses_cap": {"company":"Media.net","service":"Media.net","category":"advertising","description":"Media.net cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.media.net/privacy-policy/"},
     "moatID": {"company":"Oracle MOAT","service":"MOAT Analytics","category":"advertising","description":"Oracle MOAT viewability measurement cookie for ad impression verification and fraud detection","consent_burden":"required","lifetime":"2 years","docs_url":"https://www.oracle.com/legal/privacy/advertising-privacy-policy.html"},
+    "moi_oppref": {"company":"AGMO Projects","service":"Museum of Illusions Barcelona","category":"advertising","consent_burden":"required","docs_url":"https://illusions-museum.com/cookies/","description":"Retains the ChatGPT Ads click identifier so a resulting purchase can be attributed to the ad."},
     "monster_*": {"company":"Monster","service":"Monster Job Board","category":"advertising","description":"Monster job board widget and conversion pixel cookie for employer recruitment attribution","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://www.monster.com/privacy/en/A/cookie-policy"},
     "moxuuid": {"company":"MEDIAWAYSS","service":"MEDIAWAYSS","category":"advertising","description":"MEDIAWAYSS cookie declared for personalised advertising.","consent_burden":"required_strict","docs_url":"https://www.vidverto.io/privacy-policy"},
     "mrgreen_aff_*": {"company":"Mr Green (William Hill)","service":"Mr Green Affiliate","category":"advertising","description":"Mr Green casino affiliate tracking cookie for player referral attribution","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://www.mrgreen.com/en/privacy-policy"},
