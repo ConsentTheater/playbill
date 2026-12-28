@@ -1,7 +1,7 @@
 {
   "category": "session_recording",
   "description": "Heatmaps, session replays, screen recording, click tracking, scroll tracking",
-  "stats": { "cookies": 80, "domains": 122, "companies": 61 },
+  "stats": { "cookies": 82, "domains": 122, "companies": 61 },
   "cookies": {
     "ANONCHK": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Indicates whether MUID is transferred to ANID, used for advertising purposes by Microsoft","consent_burden":"contested","lifetime":"10 minutes","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "CLID": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Identifies the first time Clarity saw this user on any site using Clarity","consent_burden":"contested","lifetime":"1 year","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
@@ -19,6 +19,8 @@
     "_ce.s": {"company":"Crazy Egg","service":"Crazy Egg","category":"session_recording","description":"Crazy Egg session recording cookie for heatmap and user session replay tracking","consent_burden":"required","lifetime":"1 year","docs_url":"https://www.crazyegg.com/privacy"},
     "_ceir": {"company":"Crazy Egg","service":"Crazy Egg","category":"session_recording","description":"Tracks whether a visitor is a returning user across Crazy Egg recording sessions","consent_burden":"contested","lifetime":"5 years","docs_url":"https://www.crazyegg.com/privacy"},
     "_clck": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Persists the Clarity user ID and preferences for session replay and heatmap analytics","consent_burden":"contested","lifetime":"1 year","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
+    "_cls_s": {"company":"Glassbox","service":"Glassbox on O2","category":"session_recording","consent_burden":"required","docs_url":"https://www.o2.co.uk/cookie-policy","description":"Supports analysis of clicks, mouse movement, scrolling and form interactions on O2's website."},
+    "_cls_v": {"company":"Glassbox","service":"Glassbox on O2","category":"session_recording","consent_burden":"required","docs_url":"https://www.o2.co.uk/cookie-policy","description":"Supports analysis of clicks, mouse movement, scrolling and form interactions on O2's website."},
     "_clsk": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Connects multiple page views by a user into a single Clarity session recording","consent_burden":"contested","lifetime":"24 hours","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "_crazyegg_session": {"company":"Crazy Egg","service":"Crazy Egg","category":"session_recording","consent_burden":"required","docs_url":"https://www.psv.nl/en/cookie-statement","description":"Supports Crazy Egg’s measurement of browser interaction through heatmaps and session recordings."},
     "_cs_c": {"company":"Contentsquare","service":"Contentsquare","category":"session_recording","description":"Contentsquare consent state cookie recording user's consent for session recording","consent_burden":"minimal","lifetime":"13 months","docs_url":"https://docs.contentsquare.com/en/web/cookies/"},

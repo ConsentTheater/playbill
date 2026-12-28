@@ -1,7 +1,7 @@
 {
   "category": "marketing",
   "description": "Email marketing, SMS, push notifications, CRM tracking, marketing automation, lead capture",
-  "stats": { "cookies": 861, "domains": 743, "companies": 654 },
+  "stats": { "cookies": 862, "domains": 743, "companies": 655 },
   "cookies": {
     "2c.dId": {"company":"Nosto","service":"Nosto","category":"marketing","consent_burden":"required","docs_url":"https://help.nosto.com/en/articles/1834555-nosto-cookie-summary","description":"Links Nosto shopper profiles across devices when cross-device personalization is enabled."},
     "2c.dc": {"company":"Nosto","service":"Nosto","category":"marketing","consent_burden":"required","docs_url":"https://help.nosto.com/en/articles/1834555-nosto-cookie-summary","description":"Records which Nosto promotional popups the visitor saw or minimized."},
@@ -744,6 +744,7 @@
     "ssCartProducts": {"company":"Searchspring","service":"Searchspring Personalization and Reporting","category":"marketing","consent_burden":"required","docs_url":"https://docs.searchspring.com/reference/searchspring-cookies","description":"Carries cart product data for Searchspring personalized search and recommendations."},
     "ssShopperId": {"company":"Searchspring","service":"Searchspring Personalization and Reporting","category":"marketing","consent_burden":"required","docs_url":"https://docs.searchspring.com/reference/searchspring-cookies","description":"Carries the shopper identifier for Searchspring personalized search and recommendations."},
     "ssViewedProducts": {"company":"Searchspring","service":"Searchspring Personalization and Reporting","category":"marketing","consent_burden":"required","docs_url":"https://docs.searchspring.com/reference/searchspring-cookies","description":"Maintains previously viewed product information for Searchspring personalized results or recommendations."},
+    "ssupp.visits": {"company":"Smartsupp","service":"Smartsupp Live Chat","category":"marketing","consent_burden":"required","docs_url":"https://help.smartsupp.com/en/articles/12647741-data-privacy-gdpr","description":"Counts earlier visits in older Smartsupp widgets to target automated messages and Flows."},
     "stamped_*": {"company":"Stamped.io","service":"Stamped Reviews","category":"marketing","description":"Stamped.io Shopify reviews and loyalty cookie for customer review tracking and rewards program","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://stamped.io/privacy-policy"},
     "storyblok_*": {"company":"Storyblok","service":"Storyblok CMS Marketing","category":"marketing","description":"Storyblok headless CMS marketing cookie for content performance and visual editor analytics","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://www.storyblok.com/legal/privacy-policy"},
     "strapi_marketing_*": {"company":"Strapi","service":"Strapi CMS Marketing","category":"marketing","description":"Strapi open-source headless CMS marketing cookie for content management and API usage tracking","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://strapi.io/privacy"},

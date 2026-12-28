@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1845, "domains": 2427, "companies": 1750 },
+  "stats": { "cookies": 1846, "domains": 2427, "companies": 1750 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -623,6 +623,7 @@
     "av-tp-bsw": {"company":"AntVoice","service":"AntVoice","category":"advertising","description":"State used by AntVoice for advertising personalisation and advertising measurement.","consent_burden":"required_strict","docs_url":"https://www.antvoice.com/en/privacy-policy/","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
     "av-tp-gadx": {"company":"AntVoice","service":"AntVoice","category":"advertising","description":"State used by AntVoice for advertising personalisation and advertising measurement.","consent_burden":"required_strict","docs_url":"https://www.antvoice.com/en/privacy-policy/","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
     "avcid-*": {"company":"richAudience","service":"richAudience","category":"advertising","consent_burden":"required_strict","description":"ID Syncing with DSP / SSP for communications using Open RTB protocol","pattern":true,"lifetime":"90 days","docs_url":"https://richaudience.com/en/privacy/"},
+    "aw3241": {"company":"Awin","service":"Awin Affiliate Tracking","category":"advertising","consent_burden":"required","docs_url":"https://www.o2.co.uk/cookie-policy","description":"Measures advertising effectiveness on sites referring visitors to the O2 business portal."},
     "awc": {"company":"Awin","service":"Awin Affiliate Network","category":"advertising","description":"Awin affiliate click tracking cookie storing merchant ID and click timestamp for commission attribution","consent_burden":"required","lifetime":"30 days","docs_url":"https://www.awin.com/gb/privacy"},
     "awin_awc": {"company":"Awin","service":"Awin Affiliate Tracking","category":"advertising","consent_burden":"required","docs_url":"https://www.o2.co.uk/cookie-policy","description":"Identifies O2 visitors referred by another website who may expect a benefit such as cashback."},
     "ax_cx": {"company":"Emodo","service":"Emodo","category":"advertising","description":"State used by Emodo for limited-data ad selection.","consent_burden":"required","docs_url":"https://www.emodo.com/privacy-policy","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
