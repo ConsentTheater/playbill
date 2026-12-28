@@ -1,9 +1,10 @@
 {
   "category": "tag_manager",
   "description": "Tag management systems — container scripts that load other trackers",
-  "stats": { "cookies": 12, "domains": 45, "companies": 31 },
+  "stats": { "cookies": 13, "domains": 45, "companies": 31 },
   "cookies": {
     "_dc_gtm_*": {"company":"Google","service":"Google Tag Manager","category":"tag_manager","description":"Throttles request rate for Google Tag Manager container loading","consent_burden":"contested","pattern":true,"lifetime":"1 minute","docs_url":"https://developers.google.com/tag-platform/tag-manager/web"},
+    "_stg_opt_out_simulate": {"company":"Piwik PRO","service":"Piwik PRO Tag Manager","category":"tag_manager","consent_burden":"minimal","docs_url":"https://help.piwik.pro/support/privacy/cookies-created-for-piwik-pro-users/","description":"Simulates a visitor opt-out in Tag Manager debug mode by turning off tracking tags on the site being debugged.","lifetime":"session"},
     "_zaius_*": {"company":"Optimizely (Zaius)","service":"Zaius CDP","category":"tag_manager","description":"Zaius/Optimizely Data Platform cookie for B2C customer data collection and tag management","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.optimizely.com/legal/privacy-policy/"},
     "ensighten_*": {"company":"Ensighten","service":"Ensighten Manage","category":"tag_manager","description":"Ensighten tag management cookie for controlling tag firing rules and visitor segmentation","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://www.ensighten.com/privacy-policy/"},
     "lytics_*": {"company":"Lytics","service":"Lytics CDP","category":"tag_manager","description":"Lytics CDP tag management cookie for real-time audience decisioning and tag orchestration","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.lytics.com/privacy/"},

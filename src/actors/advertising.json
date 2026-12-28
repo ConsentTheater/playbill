@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1898, "domains": 2433, "companies": 1773 },
+  "stats": { "cookies": 1899, "domains": 2433, "companies": 1774 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1690,6 +1690,7 @@
     "tapfiliate_*": {"company":"Tapfiliate","service":"Tapfiliate","category":"advertising","description":"Tapfiliate cloud-based affiliate tracking cookie for referral program attribution","consent_burden":"contested","pattern":true,"lifetime":"90 days","docs_url":"https://tapfiliate.com/privacy/privacy-policy/"},
     "tapjoy_*": {"company":"Tapjoy","service":"Tapjoy Rewarded Ads","category":"advertising","description":"Tapjoy mobile rewarded advertising cookie for offerwall monetization and user acquisition","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.tapjoy.com/legal/players/privacy-policy/"},
     "taxuserid": {"company":"TaurusX","service":"TaurusX","category":"advertising","description":"TaurusX cookie declared for personalised advertising.","consent_burden":"required_strict","docs_url":"https://taurusx.com/privacy-policy.html"},
+    "tb_first_ad": {"company":"TargetBound Sports Ltd","service":"TargetBound","category":"advertising","consent_burden":"required","docs_url":"https://targetboundsports.com/it/cookies","description":"Attributes later orders to the first TargetBound ad that brought the visitor to the shop."},
     "tbla_id": {"company":"Yahoo","service":"Yahoo","category":"advertising","consent_burden":"required_strict","description":"This cookie is used to collect information on a visitor. This information will become an ID string with information on a specific visitor – ID information strings can be used to target groups with similar preferences, or can be used by third-party domains or ad-exchanges.","lifetime":"1 year","docs_url":"https://legal.yahoo.com/ie/en/yahoo/privacy/cookies/index.html"},
     "tcs.google_cver": {"company":"Google","service":"Google Ads","category":"advertising","consent_burden":"required","docs_url":"https://www.o2.co.uk/cookie-policy","description":"Measures ad effectiveness and helps deliver relevant O2 ads through Google."},
     "tcs.google_gid": {"company":"Google","service":"Google Ads","category":"advertising","consent_burden":"required","docs_url":"https://www.o2.co.uk/cookie-policy","description":"Measures ad effectiveness and helps deliver relevant O2 ads through Google."},
