@@ -1,7 +1,7 @@
 {
   "category": "data_leak",
   "description": "Third-party resources that expose visitor IP addresses — fonts, embeds, CDNs, maps",
-  "stats": { "cookies": 0, "domains": 827, "companies": 563 },
+  "stats": { "cookies": 0, "domains": 829, "companies": 563 },
   "cookies": {
   },
   "domains": {
@@ -581,6 +581,7 @@
     "id.gov.uk": {"company":"UK Government","service":"GOV.UK One Login","category":"data_leak","consent_burden":"required","note":"UK Government single sign-on — citizen authentication for HMRC, DWP, DVLA, and other government services","docs_url":"https://www.sign-in.service.gov.uk/privacy-notice"},
     "id.swedenconnect.se": {"company":"Swedish Government","service":"Sweden Connect","category":"data_leak","consent_burden":"required","docs_url":"https://swedenconnect.se/about/privacy/"},
     "idserver.servizicie.interno.gov.it": {"company":"Italian Government","service":"CIE (Italian eID)","category":"data_leak","consent_burden":"required","note":"Italian electronic identity card authentication server — processes citizen identity for government services","docs_url":"https://www.cartaidentita.interno.gov.it/privacy/"},
+    "iframe.mediadelivery.net": {"company":"BunnyCDN","service":"Bunny Stream Player","category":"data_leak","consent_burden":"contested","docs_url":"https://bunny.net/docs/stream/player","note":"Hosts legacy Bunny Stream iframe and direct-play URLs. Bunny documents migration of these URLs to the newer Bunny Player."},
     "imagekit.io": {"company":"ImageKit","service":"ImageKit Image CDN","category":"data_leak","consent_burden":"minimal","note":"Real-time image optimization CDN — leaks visitor IP for each image transformation request","docs_url":"https://imagekit.io/privacy-policy"},
     "images.contentful.com": {"company":"Contentful","service":"Contentful Images CDN","category":"data_leak","consent_burden":"minimal","docs_url":"https://www.contentful.com/legal/privacy-at-contentful/"},
     "images.ctfassets.net": {"company":"Contentful","service":"Contentful Image CDN","category":"data_leak","consent_burden":"minimal","docs_url":"https://www.contentful.com/legal/privacy-at-contentful/"},
@@ -666,6 +667,7 @@
     "play.google.com": {"company":"Google","service":"Google Play Store","category":"data_leak","consent_burden":"contested","note":"Google Play Store embeds (app badges, install buttons) leak visitor IP to Google","docs_url":"https://policies.google.com/privacy"},
     "play.vidyard.com": {"company":"Vidyard","service":"Vidyard Video Player","category":"data_leak","consent_burden":"contested","docs_url":"https://www.vidyard.com/privacy/"},
     "player.bunnycdn.com": {"company":"BunnyCDN","service":"Bunny Stream Player","category":"data_leak","consent_burden":"contested","docs_url":"https://bunny.net/privacy/"},
+    "player.mediadelivery.net": {"company":"BunnyCDN","service":"Bunny Stream Player","category":"data_leak","consent_burden":"contested","docs_url":"https://bunny.net/docs/stream/player","note":"Hosts the current Bunny Stream iframe player for adaptive-bitrate video playback."},
     "player.podcasts.apple.com": {"company":"Apple","service":"Apple Podcasts Embed","category":"data_leak","consent_burden":"contested","docs_url":"https://www.apple.com/legal/privacy/"},
     "player.vdocipher.com": {"company":"VdoCipher","service":"VdoCipher DRM Player","category":"data_leak","consent_burden":"contested","note":"DRM video player — tracks viewer identity, playback analytics, and implements anti-piracy measures","docs_url":"https://www.vdocipher.com/privacy-policy"},
     "player.vimeo.com/api": {"company":"Vimeo","service":"Vimeo Player API","category":"data_leak","consent_burden":"contested","note":"Vimeo player API endpoint transmitting viewer data for video analytics","docs_url":"https://vimeo.com/cookie_policy"},
