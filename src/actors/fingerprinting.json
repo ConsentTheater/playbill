@@ -1,7 +1,7 @@
 {
   "category": "fingerprinting",
   "description": "Browser fingerprinting, device identification, cross-device tracking",
-  "stats": { "cookies": 61, "domains": 152, "companies": 95 },
+  "stats": { "cookies": 63, "domains": 152, "companies": 96 },
   "cookies": {
     "TDID_v2": {"company":"The Trade Desk","service":"The Trade Desk Unified ID 2.0","category":"fingerprinting","description":"The Trade Desk UID2 cookie for cookieless identity resolution using hashed email addresses","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.thetradedesk.com/general/privacy"},
     "_1p_uid": {"company":"1plusX (Triton Digital)","service":"1plusX First-Party ID","category":"fingerprinting","description":"1plusX first-party data platform cookie for predictive audience identity resolution without cookies","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.1plusx.com/privacy-policy/"},
@@ -63,6 +63,8 @@
     "utiq_*": {"company":"Utiq","service":"Utiq Telco Consent ID","category":"fingerprinting","description":"Utiq European telco consent cookie using network-level identity for authenticated advertising","consent_burden":"required_strict","pattern":true,"lifetime":"90 days","docs_url":"https://utiq.com/privacy/"},
     "wallet_connected_*": {"company":"Various DApps","service":"Web3 Wallet Detection","category":"fingerprinting","description":"Web3 dApp cookie recording connected wallet addresses for persistent user identification across sessions","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://ethereum.org/en/privacy-policy/"},
     "web3_session_*": {"company":"Various DApps","service":"Web3 Session Fingerprint","category":"fingerprinting","description":"Web3 application session cookie linking wallet signatures to browser fingerprint for identity persistence","consent_burden":"required_strict","pattern":true,"lifetime":"session","docs_url":"https://ethereum.org/en/privacy-policy/"},
+    "wt_feid": {"company":"Mapp","service":"Mapp Intelligence","category":"fingerprinting","consent_burden":"required","docs_url":"https://docs.mapp.com/docs/which-cookies-are-set-by-mapp-intelligence","description":"Legacy Mapp pixel cookie listed for hashed fingerprint-based session recognition."},
+    "wtstp_feid": {"company":"Mapp","service":"Mapp Intelligence","category":"fingerprinting","consent_burden":"required","docs_url":"https://docs.mapp.com/docs/which-cookies-are-set-by-mapp-intelligence","description":"Smart Pixel cookie listed for hashed fingerprint-based session recognition."},
     "zeotap_uid": {"company":"Zeotap","service":"Zeotap ID+","category":"fingerprinting","description":"Zeotap deterministic identity resolution cookie linking device signals to individual user profiles","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://zeotap.com/privacy-policy/"}
   },
   "domains": {
