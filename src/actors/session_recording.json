@@ -1,7 +1,7 @@
 {
   "category": "session_recording",
   "description": "Heatmaps, session replays, screen recording, click tracking, scroll tracking",
-  "stats": { "cookies": 91, "domains": 124, "companies": 63 },
+  "stats": { "cookies": 92, "domains": 124, "companies": 63 },
   "cookies": {
     "ANONCHK": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Indicates whether MUID is transferred to ANID, used for advertising purposes by Microsoft","consent_burden":"contested","lifetime":"10 minutes","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "CLID": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Identifies the first time Clarity saw this user on any site using Clarity","consent_burden":"contested","lifetime":"1 year","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
@@ -10,6 +10,7 @@
     "QuantumMetricUserID": {"company":"Quantum Metric","service":"Quantum Metric Recording","category":"session_recording","description":"Quantum Metric persistent visitor identifier linking session replays across visits for experience analytics","consent_burden":"required","lifetime":"1 year","docs_url":"https://www.quantummetric.com/legal/privacy-policy/"},
     "SM": {"company":"Microsoft","service":"Microsoft Clarity","category":"session_recording","description":"Synchronizes the MUID across Microsoft domains for cross-site analytics","consent_burden":"contested","lifetime":"session","docs_url":"https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"},
     "TLTSID": {"company":"Acoustic","service":"Tealeaf","category":"session_recording","consent_burden":"required","docs_url":"https://help.goacoustic.com/hc/en-us/articles/360043740514--iamie-section","description":"Tealeaf session identifier linking all hits of one visit"},
+    "__SL_C_23361dd035530_KEY": {"company":"Smartlook","service":"Smartlook","category":"session_recording","consent_burden":"required_strict","description":"Smartlook cookie disclosed for heatmaps, interaction monitoring, and session recording on Toy Motor's site.","docs_url":"https://www.toymotor.it/cookie-policy/"},
     "__insp_uid": {"company":"Inspectlet","service":"Inspectlet","category":"session_recording","description":"Unique Inspectlet user identifier for session replay and visitor segmentation","consent_burden":"contested","lifetime":"1 year","docs_url":"https://www.inspectlet.com/legal"},
     "__insp_wid": {"company":"Inspectlet","service":"Inspectlet","category":"session_recording","description":"Inspectlet session recording window identifier for heatmap and funnel analytics","consent_burden":"contested","lifetime":"1 year","docs_url":"https://www.inspectlet.com/legal"},
     "__uf_*": {"company":"Userflow","service":"Userflow","category":"session_recording","description":"Userflow product tour and onboarding cookie for tracking user progress through guided flows","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://userflow.com/privacy"},
