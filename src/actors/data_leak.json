@@ -1,7 +1,7 @@
 {
   "category": "data_leak",
   "description": "Third-party resources that expose visitor IP addresses — fonts, embeds, CDNs, maps",
-  "stats": { "cookies": 0, "domains": 858, "companies": 565 },
+  "stats": { "cookies": 0, "domains": 862, "companies": 565 },
   "cookies": {
   },
   "domains": {
@@ -801,8 +801,12 @@
     "wallet.coinbase.com": {"company":"Coinbase","service":"Coinbase Wallet","category":"data_leak","consent_burden":"required","docs_url":"https://www.coinbase.com/legal/privacy"},
     "wallet.polygon.technology": {"company":"Polygon Labs","service":"Polygon Bridge","category":"data_leak","consent_burden":"required","docs_url":"https://polygon.technology/privacy-policy"},
     "wbc-live-1-cdn.edge-cdn.net": {"company":"movingimage","service":"movingimage Enterprise Video Platform","category":"data_leak","consent_burden":"contested","docs_url":"https://help.movingimage.com/docs/service-domains-and-ports","note":"movingimage lists this hostname for adaptive live webcast playback."},
+    "wbc-live-1-eip-cdn.edge-cdn.net": {"company":"movingimage","service":"movingimage Enterprise Video Platform","category":"data_leak","consent_burden":"contested","docs_url":"https://help.movingimage.com/docs/service-domains-and-ports","note":"Documented limited-IP CDN hostname for adaptive movingimage webcast playback."},
     "wbc-live-bkp-2-cdn.edge-cdn.net": {"company":"movingimage","service":"movingimage Enterprise Video Platform","category":"data_leak","consent_burden":"contested","docs_url":"https://help.movingimage.com/docs/service-domains-and-ports","note":"movingimage lists this hostname for backup adaptive live webcast playback."},
     "wbc-live-cdn.edge-cdn.net": {"company":"movingimage","service":"movingimage Enterprise Video Platform","category":"data_leak","consent_burden":"contested","docs_url":"https://help.movingimage.com/docs/service-domains-and-ports","note":"movingimage lists this hostname for adaptive live webcast playback."},
+    "wbc-live-eip-bkp-2-cdn.edge-cdn.net": {"company":"movingimage","service":"movingimage Enterprise Video Platform","category":"data_leak","consent_burden":"contested","docs_url":"https://help.movingimage.com/docs/service-domains-and-ports","note":"Documented limited-IP CDN hostname for adaptive movingimage webcast playback."},
+    "wbc-live-eip-bkp-cdn.edge-cdn.net": {"company":"movingimage","service":"movingimage Enterprise Video Platform","category":"data_leak","consent_burden":"contested","docs_url":"https://help.movingimage.com/docs/service-domains-and-ports","note":"Documented limited-IP CDN hostname for adaptive movingimage webcast playback."},
+    "wbc-live-eip-cdn.edge-cdn.net": {"company":"movingimage","service":"movingimage Enterprise Video Platform","category":"data_leak","consent_burden":"contested","docs_url":"https://help.movingimage.com/docs/service-domains-and-ports","note":"Documented limited-IP CDN hostname for adaptive movingimage webcast playback."},
     "web.app": {"company":"Google","service":"Firebase Hosting","category":"data_leak","consent_burden":"minimal","note":"Firebase-hosted sites expose visitor IP to Google Cloud","docs_url":"https://firebase.google.com/support/privacy"},
     "webanalytics.bund.de": {"company":"German Federal Government","service":"German Federal Web Analytics","category":"data_leak","consent_burden":"minimal","note":"Self-hosted Matomo analytics for German federal websites; IP data stays in EU","docs_url":"https://www.bund.de/DE/Datenschutz/datenschutz_node.html"},
     "websitecarbon.com": {"company":"Scamper Ltd","service":"Website Carbon Badge","category":"data_leak","consent_burden":"contested","note":"The Website Carbon badge sends the full current page URL to its measurement API and caches the returned badge data in localStorage.","docs_url":"https://www.websitecarbon.com/badge/"},
