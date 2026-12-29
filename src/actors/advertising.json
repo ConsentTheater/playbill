@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1991, "domains": 2433, "companies": 1810 },
+  "stats": { "cookies": 1992, "domains": 2433, "companies": 1811 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -396,6 +396,7 @@
     "_fbc_*": {"company":"Meta","service":"Meta Pixel","category":"advertising","description":"Meta Pixel click identifier cookie linking ad click to on-site conversion per domain","consent_burden":"required_strict","pattern":true,"lifetime":"90 days","docs_url":"https://developers.facebook.com/docs/meta-pixel/"},
     "_fbp": {"company":"Meta","service":"Meta Pixel","category":"advertising","description":"Identifies the browser for delivering advertising and measuring ad effectiveness across Facebook","consent_burden":"required_strict","lifetime":"90 days","docs_url":"https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/fbp-and-fbc/"},
     "_fbq": {"company":"Meta","service":"Meta Pixel (Legacy)","category":"advertising","description":"Legacy Facebook Pixel queue cookie for buffering tracking events before SDK loads","consent_burden":"required","lifetime":"session","docs_url":"https://developers.facebook.com/docs/meta-pixel/"},
+    "_feathr_session_ID": {"company":"Feathr","service":"Feathr retargeting","category":"advertising","consent_burden":"required_strict","docs_url":"https://www.financialprofessionals.org/cookies-policy","description":"Supports delivery of retargeting ads through Feathr."},
     "_fera_*": {"company":"Fera.ai","service":"Fera Reviews & Social Proof","category":"advertising","description":"Fera.ai product review and social proof widget cookie for display personalization and analytics","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://www.fera.ai/privacy-policy"},
     "_firework_*": {"company":"Firework","service":"Firework Video Commerce","category":"advertising","description":"Firework shoppable video and livestream platform cookie for viewer engagement and conversion tracking","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://firework.com/legal/privacy-policy/"},
     "_flx-uid": {"company":"Dorvan","service":"Flux Bidder","category":"advertising","description":"Flux Bidder cookie declared for personalised advertising.","consent_burden":"required_strict","docs_url":"https://www.dorvan.it/flux-bidder-privacy-policy"},
