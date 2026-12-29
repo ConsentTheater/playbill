@@ -1,7 +1,7 @@
 {
   "category": "fingerprinting",
   "description": "Browser fingerprinting, device identification, cross-device tracking",
-  "stats": { "cookies": 66, "domains": 152, "companies": 97 },
+  "stats": { "cookies": 67, "domains": 152, "companies": 98 },
   "cookies": {
     "DotmetricsDomainFPH": {"company":"Fistnet d.o.o.","service":"DotMetrics audience measurement","category":"fingerprinting","consent_burden":"required","docs_url":"https://iris.ipsos.com/site-centric-privacy/","description":"Identifies a device using a hash for the DotMetrics audience measurement service."},
     "DotmetricsDomainFPHStress": {"company":"Fistnet d.o.o.","service":"DotMetrics audience measurement","category":"fingerprinting","consent_burden":"required","docs_url":"https://iris.ipsos.com/site-centric-privacy/","description":"Testing-environment counterpart of the DotMetrics cookie that identifies a device using a hash."},
@@ -60,6 +60,7 @@
     "seedtag_*": {"company":"Seedtag","service":"Seedtag Contextual AI","category":"fingerprinting","description":"Seedtag contextual advertising cookie combining content analysis with device signals for cookieless targeting","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.seedtag.com/privacy-policy/"},
     "sharedid": {"company":"Prebid.org","service":"Prebid SharedID","category":"fingerprinting","description":"Prebid SharedID first-party cookie providing a shared user identifier across header bidding demand partners","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://docs.prebid.org/dev-docs/modules/sharedIdSystem.html"},
     "tapad_*": {"company":"Tapad","service":"Tapad Device Graph","category":"fingerprinting","description":"Tapad cross-device identity graph cookie linking devices to a single user profile","consent_burden":"required_strict","pattern":true,"lifetime":"2 months","docs_url":"https://www.tapad.com/privacy"},
+    "tdfp": {"company":"Tradedoubler","service":"Tradedoubler affiliate attribution","category":"fingerprinting","consent_burden":"contested","description":"Stores a device fingerprint calculated from browser characteristics to attribute a purchase to an affiliate partner.","docs_url":"https://marmitek.com/fr/pages/cookies"},
     "tu_*": {"company":"TransUnion","service":"TransUnion TruAudience","category":"fingerprinting","description":"TransUnion TruAudience cookie linking credit bureau consumer data to digital advertising identifiers for identity resolution","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.transunion.com/privacy"},
     "uid": {"company":"Adform","service":"Adform Cross-Device","category":"fingerprinting","description":"Adform cross-device identifier cookie for linking multiple devices to a single advertising profile","consent_burden":"required_strict","lifetime":"2 months","docs_url":"https://site.adform.com/privacy-center/"},
     "uid2_*": {"company":"The Trade Desk","service":"UID 2.0 (Unified ID)","category":"fingerprinting","description":"UID 2.0 encrypted email-based identifier for post-cookie cross-site ad tracking — converts email addresses into persistent advertising IDs","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.thetradedesk.com/general/privacy"},
