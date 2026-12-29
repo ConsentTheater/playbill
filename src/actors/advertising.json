@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 2114, "domains": 2433, "companies": 1851 },
+  "stats": { "cookies": 2115, "domains": 2433, "companies": 1851 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -298,6 +298,7 @@
     "_RwBf": {"company":"Microsoft","service":"Bing Ads","category":"advertising","description":"Bing Ads cookie storing information about ad interactions and conversion tracking","consent_burden":"required","lifetime":"session","docs_url":"https://about.ads.microsoft.com/en-us/resources/policies/microsoft-advertising-privacy-policy"},
     "_RxBf": {"company":"Microsoft","service":"Microsoft Bing Ads","category":"advertising","consent_burden":"required","docs_url":"https://www.digi-belgium.be/fr/cookies-notice","description":"Measures visits from campaigns and clicks on banners and calls to action, and tracks order flow for Bing advertising."},
     "_ScCbts": {"company":"Snap Inc.","service":"Snap Pixel","category":"advertising","consent_burden":"required","docs_url":"https://monzo.com/legal/cookie-notice/version-1-17","description":"Supports Snapchat targeted advertising."},
+    "__141_exp": {"company":"Beachfront","service":"Beachfront video advertising","category":"advertising","description":"Stores A/B experiment data to improve Beachfront video ad delivery.","consent_burden":"required","docs_url":"https://www.youfibre.com/legal/cookies-we-use/"},
     "__Host-aswg_uid": {"company":"Adswag","service":"Adswag","category":"advertising","description":"Adswag own-domain identifier cookie set by its bidding endpoint with Purpose 1 consent. The vendor states that it is used internally rather than synchronised to third parties.","consent_burden":"required_strict","docs_url":"https://content.adswag.ai/legal/privacy-policy.en.html"},
     "__Host-dp_oppref": {"company":"drive&park Booking","service":"drive&park booking website","category":"advertising","consent_burden":"required","description":"Remembers a ChatGPT ad click identifier so a later booking can be attributed to the ad.","docs_url":"https://driveandpark.de/cookies"},
     "__Host-portal-ad-session": {"company":"Portal Wholesale, LLC","service":"Portal Wholesale","category":"advertising","consent_burden":"required","description":"Attributes a signup conversion to the advertising or campaign link the visitor followed.","lifetime":"up to 90 days","docs_url":"https://portalwholesale.com/company/privacy"},
