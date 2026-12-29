@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 1993, "domains": 2433, "companies": 1812 },
+  "stats": { "cookies": 1994, "domains": 2433, "companies": 1812 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1201,6 +1201,7 @@
     "lv7d": {"company":"YOC","service":"VIS.X","category":"advertising","description":"VIS.X cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://yoc.com/privacy"},
     "lv_tracking_*": {"company":"LVMH","service":"Louis Vuitton Web Tracking","category":"advertising","description":"Louis Vuitton (LVMH) retargeting cookie for luxury product browsing and purchase attribution","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://eu.louisvuitton.com/eng-e1/legal-notice/personal-data-protection"},
     "m32_*": {"company":"M32 Connect","service":"M32 Connect Exchange","category":"advertising","description":"M32 Connect ad exchange cookie for header bidding and programmatic marketplace transactions","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://m32connect.com/privacy-policy/"},
+    "mako_UID": {"company":"Eyeota","service":"Eyeota","category":"advertising","consent_burden":"required","docs_url":"https://www.alpinecars.ie/cookies-policy","description":"Helps measure advertising performance and personalize ads based on site activity."},
     "mako_fpc_id": {"company":"Eyeota","service":"Eyeota","category":"advertising","description":"Eyeota cookie declared for personalized advertising and audience profiles.","consent_burden":"required_strict","docs_url":"https://www.eyeota.com/privacy-center"},
     "mango_web_*": {"company":"Mango","service":"Mango Web Tracking","category":"advertising","description":"Mango fashion retargeting pixel for product browsing and purchase intent tracking","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://shop.mango.com/gb/privacy-policy"},
     "map_*": {"company":"Sirdata","service":"Sirdata","category":"advertising","description":"Sirdata cookie declared for personalized advertising and audience profiles.","consent_burden":"required_strict","docs_url":"https://www.sirdata.io/en/vie-privee/","pattern":true},
