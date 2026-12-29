@@ -1,12 +1,13 @@
 {
   "category": "tag_manager",
   "description": "Tag management systems — container scripts that load other trackers",
-  "stats": { "cookies": 13, "domains": 45, "companies": 31 },
+  "stats": { "cookies": 14, "domains": 45, "companies": 32 },
   "cookies": {
     "_dc_gtm_*": {"company":"Google","service":"Google Tag Manager","category":"tag_manager","description":"Throttles request rate for Google Tag Manager container loading","consent_burden":"contested","pattern":true,"lifetime":"1 minute","docs_url":"https://developers.google.com/tag-platform/tag-manager/web"},
     "_stg_opt_out_simulate": {"company":"Piwik PRO","service":"Piwik PRO Tag Manager","category":"tag_manager","consent_burden":"minimal","docs_url":"https://help.piwik.pro/support/privacy/cookies-created-for-piwik-pro-users/","description":"Simulates a visitor opt-out in Tag Manager debug mode by turning off tracking tags on the site being debugged.","lifetime":"session"},
     "_zaius_*": {"company":"Optimizely (Zaius)","service":"Zaius CDP","category":"tag_manager","description":"Zaius/Optimizely Data Platform cookie for B2C customer data collection and tag management","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.optimizely.com/legal/privacy-policy/"},
     "ensighten_*": {"company":"Ensighten","service":"Ensighten Manage","category":"tag_manager","description":"Ensighten tag management cookie for controlling tag firing rules and visitor segmentation","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://www.ensighten.com/privacy-policy/"},
+    "ga_gtm": {"company":"Digital Remedy","service":"Digital Remedy tracking","category":"tag_manager","consent_burden":"required","docs_url":"https://www.millerwelds.com/en-US/cookie-policy","description":"Supports the Digital Remedy integration with Google Tag Manager for deploying marketing tags."},
     "lytics_*": {"company":"Lytics","service":"Lytics CDP","category":"tag_manager","description":"Lytics CDP tag management cookie for real-time audience decisioning and tag orchestration","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.lytics.com/privacy/"},
     "mp_*_api_host_override": {"company":"mParticle","service":"mParticle SDK","category":"tag_manager","description":"mParticle API host override cookie for routing SDK calls through custom proxy endpoints","consent_burden":"contested","pattern":true,"lifetime":"session","docs_url":"https://docs.mparticle.com/developers/sdk/web/configuration/"},
     "rl_*": {"company":"RudderStack","service":"RudderStack SDK","category":"tag_manager","description":"RudderStack open-source CDP cookie storing anonymous ID, user traits, and session data for tag routing","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.rudderstack.com/privacy-policy/"},
