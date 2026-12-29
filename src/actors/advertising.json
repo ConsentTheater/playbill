@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 2120, "domains": 2433, "companies": 1855 },
+  "stats": { "cookies": 2121, "domains": 2433, "companies": 1856 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1751,6 +1751,7 @@
     "rmsUUcrt_n": {"company":"EXTE","service":"Rich Audience","category":"advertising","description":"State used by Rich Audience for limited-data ad selection.","consent_burden":"required","docs_url":"https://legal.richaudience.com/privacy-policy/","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
     "rmsUUltm_n": {"company":"EXTE","service":"Rich Audience","category":"advertising","description":"State used by Rich Audience for limited-data ad selection.","consent_burden":"required","docs_url":"https://legal.richaudience.com/privacy-policy/","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
     "roku_ads_*": {"company":"Roku","service":"Roku Advertising","category":"advertising","description":"Roku advertising platform cookie for OneView cross-screen ad targeting and measurement","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.roku.com/en-us/legal/privacy-policy"},
+    "rp-ads-docente": {"company":"RegisPro","service":"RegisPro school register platform","category":"advertising","description":"Tells public pages to show ads to signed-in teachers whose free trial is active or has ended.","consent_burden":"required","docs_url":"https://www.regispro.it/cookies"},
     "rp_gclid": {"company":"Racks Point","service":"Racks Point Store","category":"advertising","consent_burden":"required","description":"Stores the Google ad click identifier to attribute a later purchase to the click, when permitted.","docs_url":"https://rackspoint.com/nl/cookiebeleid"},
     "rp_uidfp": {"company":"Readpeak","service":"Readpeak","category":"advertising","description":"State used by Readpeak for advertising personalisation, advertising measurement and content measurement.","consent_burden":"required_strict","docs_url":"https://www.readpeak.com/readpeak-privacy-policy","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
     "rp_uidtp": {"company":"Readpeak","service":"Readpeak","category":"advertising","description":"State used by Readpeak for advertising personalisation, advertising measurement and content measurement.","consent_burden":"required_strict","docs_url":"https://www.readpeak.com/readpeak-privacy-policy","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
