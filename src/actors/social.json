@@ -1,7 +1,7 @@
 {
   "category": "social",
   "description": "Social media embeds, sharing widgets, social login, social plugins",
-  "stats": { "cookies": 78, "domains": 277, "companies": 152 },
+  "stats": { "cookies": 79, "domains": 277, "companies": 153 },
   "cookies": {
     "APISID": {"company":"Google","service":"Google Accounts","category":"social","description":"Google API session identifier for authenticating YouTube embeds and Google integrations","consent_burden":"contested","lifetime":"2 years","docs_url":"https://policies.google.com/technologies/cookies"},
     "GPS": {"company":"Google","service":"YouTube","category":"social","description":"YouTube GPS cookie for recording geolocation data on mobile devices viewing embedded videos","consent_burden":"required","lifetime":"30 minutes","docs_url":"https://policies.google.com/technologies/cookies"},
@@ -60,6 +60,7 @@
     "oo": {"company":"Meta","service":"Facebook","category":"social","description":"Facebook opt-out cookie recording user advertising preference to disable targeted ads off Facebook","consent_burden":"minimal","lifetime":"5 years","docs_url":"https://www.facebook.com/policies/cookies/"},
     "ow_*": {"company":"OpenWeb","service":"OpenWeb (Spot.IM) Comments","category":"social","description":"OpenWeb (formerly Spot.IM) commenting platform cookie for user identity and engagement tracking","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.openweb.com/legal-and-privacy/privacy/"},
     "personalization_id": {"company":"X Corp","service":"X (Twitter)","category":"social","description":"X/Twitter personalization cookie for cross-site tracking and content recommendations","consent_burden":"required_strict","lifetime":"2 years","docs_url":"https://help.twitter.com/en/rules-and-policies/twitter-cookies"},
+    "pigeon_state": {"company":"Meta Platforms Ireland Limited","service":"Instagram embedded content","category":"social","consent_burden":"contested","description":"Enables embedded Instagram content to be unblocked during the browser session.","docs_url":"https://www.oktoberfest.de/meta/datenschutz"},
     "player": {"company":"Vimeo","service":"Vimeo","category":"social","description":"Vimeo player preferences cookie storing volume, quality, and playback settings","consent_burden":"minimal","lifetime":"1 year","docs_url":"https://vimeo.com/cookie_policy"},
     "presence": {"company":"Meta","service":"Facebook","category":"social","description":"Tracks the user's online/offline chat status and active window state on Facebook","consent_burden":"contested","lifetime":"session","docs_url":"https://www.facebook.com/policies/cookies/"},
     "rc": {"company":"Meta","service":"Facebook","category":"social","description":"Facebook routing cookie for load balancing and server affinity during user sessions","consent_burden":"minimal","lifetime":"session","docs_url":"https://www.facebook.com/policies/cookies/"},
