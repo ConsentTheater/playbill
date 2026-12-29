@@ -1,11 +1,12 @@
 {
   "category": "fingerprinting",
   "description": "Browser fingerprinting, device identification, cross-device tracking",
-  "stats": { "cookies": 67, "domains": 152, "companies": 98 },
+  "stats": { "cookies": 68, "domains": 152, "companies": 99 },
   "cookies": {
     "DotmetricsDomainFPH": {"company":"Fistnet d.o.o.","service":"DotMetrics audience measurement","category":"fingerprinting","consent_burden":"required","docs_url":"https://iris.ipsos.com/site-centric-privacy/","description":"Identifies a device using a hash for the DotMetrics audience measurement service."},
     "DotmetricsDomainFPHStress": {"company":"Fistnet d.o.o.","service":"DotMetrics audience measurement","category":"fingerprinting","consent_burden":"required","docs_url":"https://iris.ipsos.com/site-centric-privacy/","description":"Testing-environment counterpart of the DotMetrics cookie that identifies a device using a hash."},
     "TDID_v2": {"company":"The Trade Desk","service":"The Trade Desk Unified ID 2.0","category":"fingerprinting","description":"The Trade Desk UID2 cookie for cookieless identity resolution using hashed email addresses","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.thetradedesk.com/general/privacy"},
+    "VtexFingerPrint": {"company":"VTEX","service":"VTEX commerce platform","category":"fingerprinting","description":"Generates a device fingerprint for transaction security and fraud controls.","consent_burden":"minimal","docs_url":"https://www.miniso.pe/politica-de-cookies"},
     "_1p_uid": {"company":"1plusX (Triton Digital)","service":"1plusX First-Party ID","category":"fingerprinting","description":"1plusX first-party data platform cookie for predictive audience identity resolution without cookies","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.1plusx.com/privacy-policy/"},
     "_augur_uid": {"company":"Augur","service":"Augur Identity Resolution","category":"fingerprinting","description":"Augur AI-powered device fingerprinting cookie for linking anonymous devices to real identities across devices and sessions","consent_burden":"required_strict","lifetime":"2 years","docs_url":"https://www.augur.io/privacy-policy"},
     "_cc_id": {"company":"Crux (Lotame)","service":"Lotame Cross-Device Graph","category":"fingerprinting","description":"Lotame cross-device cookie collecting browser and device signals for deterministic identity matching","consent_burden":"required_strict","lifetime":"6 months","docs_url":"https://www.lotame.com/about-lotame/privacy/"},

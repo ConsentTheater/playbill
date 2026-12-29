@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 2119, "domains": 2433, "companies": 1854 },
+  "stats": { "cookies": 2120, "domains": 2433, "companies": 1855 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1614,6 +1614,7 @@
     "pj_*": {"company":"Pepperjam (Partnerize)","service":"Partnerize Affiliate","category":"advertising","description":"Partnerize (formerly Pepperjam) affiliate tracking cookie for partner-driven conversion attribution","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://partnerize.com/privacy"},
     "pl_user_id": {"company":"PowerLinks","service":"PowerLinks","category":"advertising","consent_burden":"required_strict","description":"This cookie registers data on the visitor. The information is used to optimize advertisement relevance.","lifetime":"3 months","docs_url":"https://www.powerlinks.com/privacy-policy/"},
     "playwire_*": {"company":"Playwire","service":"Playwire Revenue Amplification","category":"advertising","description":"Playwire ad revenue platform cookie for gaming and entertainment publisher monetization","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.playwire.com/privacy-policy"},
+    "plea-demo-receipt": {"company":"Plea","service":"Plea Legal","category":"advertising","description":"Counts an advert-driven demo request only once, and is only set if the visitor allowed ad measurement.","consent_burden":"required","docs_url":"https://plea.legal/legal/cookies"},
     "plista_*": {"company":"Plista","service":"Plista Native Advertising","category":"advertising","description":"Plista content recommendation and native advertising tracking cookie for audience profiling","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.plista.com/about/privacy/"},
     "pluto": {"company":"Epsilon","service":"Fastclick","category":"advertising","consent_burden":"required_strict","description":"The Session ID is used to track preference information.","lifetime":"13 months","docs_url":"https://legal.epsilon.com/global-privacy-policies/"},
     "pluto2": {"company":"Epsilon","service":"Fastclick","category":"advertising","consent_burden":"required_strict","description":"This is a temporary cookie that is created in the case when no PLUTO cookie is set AND the user hits the advertiser site where a Re-Targeting pixel has been executed.","lifetime":"13 months","docs_url":"https://legal.epsilon.com/global-privacy-policies/"},
