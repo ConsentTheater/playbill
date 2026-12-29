@@ -1,7 +1,7 @@
 {
   "category": "fingerprinting",
   "description": "Browser fingerprinting, device identification, cross-device tracking",
-  "stats": { "cookies": 65, "domains": 152, "companies": 97 },
+  "stats": { "cookies": 66, "domains": 152, "companies": 97 },
   "cookies": {
     "DotmetricsDomainFPH": {"company":"Fistnet d.o.o.","service":"DotMetrics audience measurement","category":"fingerprinting","consent_burden":"required","docs_url":"https://iris.ipsos.com/site-centric-privacy/","description":"Identifies a device using a hash for the DotMetrics audience measurement service."},
     "DotmetricsDomainFPHStress": {"company":"Fistnet d.o.o.","service":"DotMetrics audience measurement","category":"fingerprinting","consent_burden":"required","docs_url":"https://iris.ipsos.com/site-centric-privacy/","description":"Testing-environment counterpart of the DotMetrics cookie that identifies a device using a hash."},
@@ -22,6 +22,7 @@
     "_rk_wallet": {"company":"Rainbow","service":"RainbowKit Wallet Detection","category":"fingerprinting","description":"RainbowKit wallet detection cookie — records which crypto wallets users have installed, creating a financial technology fingerprint","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://rainbow.me/privacy"},
     "_thr_id": {"company":"Throtle","service":"Throtle Identity Resolution","category":"fingerprinting","description":"Throtle deterministic identity cookie — matches offline PII to online identifiers for persistent cross-device identity graphs","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://throtle.io/privacy/"},
     "_tu_id": {"company":"TransUnion","service":"TransUnion TruAudience","category":"fingerprinting","description":"Credit bureau identity cookie — links consumer credit file data with online identifiers for cross-device identity resolution","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://www.transunion.com/privacy"},
+    "_vid": {"company":"FingerprintJS","service":"FingerprintJS Pro","category":"fingerprinting","consent_burden":"required_strict","docs_url":"https://www.lidl.co.uk/c/my-lidl-account-cookies/s10029575","description":"Holds the device identifier calculated by the FingerprintJS library for the My Lidl Account integration."},
     "_vid_t": {"company":"FingerprintJS","service":"FingerprintJS Pro","category":"fingerprinting","description":"FingerprintJS visitor identifier timestamp for fingerprint freshness validation","consent_burden":"required_strict","lifetime":"1 year","docs_url":"https://fingerprint.com/privacy-policy/"},
     "_w3m_*": {"company":"WalletConnect","service":"Web3Modal Wallet Detection","category":"fingerprinting","description":"Web3Modal wallet connection cookie — records which cryptocurrency wallets are installed and connected, fingerprinting the user's crypto ecosystem","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://walletconnect.com/privacy"},
     "adform_cid": {"company":"Adform","service":"Adform Identity","category":"fingerprinting","description":"Adform client identifier cookie for cross-device tracking and programmatic advertising identity resolution","consent_burden":"required_strict","lifetime":"2 months","docs_url":"https://site.adform.com/privacy-center/"},
