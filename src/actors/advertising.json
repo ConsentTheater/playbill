@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 2130, "domains": 2433, "companies": 1863 },
+  "stats": { "cookies": 2131, "domains": 2433, "companies": 1864 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -959,6 +959,7 @@
     "dax_listenerid": {"company":"Global","service":"DAX","category":"advertising","consent_burden":"required","description":"Supports campaign monitoring and reporting for digital audio advertising.","docs_url":"https://business.ee.co.uk/cookies/"},
     "daxaudio": {"company":"DAX","service":"DAX advertising measurement","category":"advertising","consent_burden":"required","docs_url":"https://www.firstchoice.co.uk/holiday/info/cookies-notice","description":"Supports audio listener studies for advertising measurement."},
     "dbv": {"company":"Epom","service":"Epom","category":"advertising","description":"Epom cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://epom.com/privacy-policy","note":"Epom advertising-service declaration; no cookie payload or universal expiry is inferred from its name."},
+    "dc_utm_data": {"company":"DirectCloud","service":"DirectCloud business cloud storage website","category":"advertising","consent_burden":"required","description":"Measures the effectiveness of advertising.","docs_url":"https://directcloud.jp/cookie_policy","lifetime":"7 days"},
     "dcv": {"company":"Epom","service":"Epom","category":"advertising","description":"Epom cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://epom.com/privacy-policy","note":"Epom advertising-service declaration; no cookie payload or universal expiry is inferred from its name."},
     "de_tp_cookie": {"company":"Digital East","service":"Digital East","category":"advertising","description":"Digital East cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://digitaleast.mobi/privacy-policy/"},
     "decathlon_tracking_*": {"company":"Decathlon","service":"Decathlon Web Tracking","category":"advertising","description":"Decathlon sports equipment retargeting cookie for product browsing and category interest","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://www.decathlon.com/pages/privacy-policy"},
