@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 2126, "domains": 2433, "companies": 1860 },
+  "stats": { "cookies": 2127, "domains": 2433, "companies": 1861 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -2026,6 +2026,7 @@
     "unruly_*": {"company":"Tremor International","service":"Unruly Video Advertising","category":"advertising","description":"Unruly (Tremor International) video SSP cookie for emotional targeting and outstream ad delivery","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.tremor.video/privacy-policy"},
     "userPlatform": {"company":"Minute Media","service":"Minute Media","category":"advertising","description":"Minute Media cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.minutegroup.com/policies/privacy-policy","note":"Scoped to the documented Minute Media integration; the literal name does not uniquely identify this software in every deployment."},
     "user_nexverse": {"company":"BMEG ME","service":"Nexverse.ai","category":"advertising","description":"Nexverse.ai cookie declared for personalised advertising.","consent_burden":"required_strict","docs_url":"https://nexverse.ai/privacy-policy-eu"},
+    "ush_gclid": {"company":"Tours and Adventure S.R.L.","service":"Ushuaia Tours excursion bookings","category":"advertising","consent_burden":"required","description":"Remembers the Google ad click identifier and date to measure which ads generate excursion bookings.","docs_url":"https://ushuaia-tours.com/politica-de-cookies/"},
     "usi": {"company":"Adnuntius","service":"Adnuntius","category":"advertising","description":"Adnuntius cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://docs.adnuntius.com/other-useful-information/identification-and-privacy/privacy-details"},
     "ut_*": {"company":"Undertone","service":"Undertone High-Impact Ads","category":"advertising","description":"Undertone ad delivery and viewability tracking for high-impact creative formats","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.undertone.com/privacy/"},
     "utiq_*": {"company":"Utiq","service":"Utiq Authentic Consent","category":"advertising","description":"European Telco identity service storing consent-based network-level advertising tokens","consent_burden":"required","pattern":true,"lifetime":"90 days","docs_url":"https://utiq.com/privacy/"},
