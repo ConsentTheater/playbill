@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 2132, "domains": 2433, "companies": 1865 },
+  "stats": { "cookies": 2133, "domains": 2433, "companies": 1865 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -805,6 +805,7 @@
     "bitq_*": {"company":"BitQ","service":"BitQ Ad Exchange","category":"advertising","description":"BitQ blockchain-based ad exchange cookie for decentralized programmatic advertising","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://bitq.io/privacy"},
     "bizzabo_lead_*": {"company":"Bizzabo","service":"Bizzabo Lead Capture","category":"advertising","description":"Bizzabo event platform lead generation cookie for sponsor exhibitor lead qualification","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.bizzabo.com/privacy"},
     "bk_uuid": {"company":"Oracle","service":"Oracle BlueKai DMP","category":"advertising","description":"Oracle BlueKai unique user identifier for cross-site audience profiling and ad targeting","consent_burden":"required_strict","lifetime":"6 months","docs_url":"https://www.oracle.com/legal/privacy/marketing-cloud-data-cloud-privacy-policy.html"},
+    "bkdu": {"company":"Oracle","service":"Oracle BlueKai","category":"advertising","consent_burden":"required","description":"Tracks the websites a visitor visits to support personalized content and advertising.","docs_url":"https://www.eribel.co.uk/uk/cookie-policy"},
     "bku": {"company":"Oracle","service":"Oracle BlueKai","category":"advertising","description":"Oracle BlueKai user identifier cookie for third-party data marketplace audience targeting","consent_burden":"required_strict","lifetime":"6 months","docs_url":"https://www.oracle.com/legal/privacy/marketing-cloud-data-cloud-privacy-policy.html"},
     "bliink": {"company":"BLIINK","service":"BLIINK","category":"advertising","description":"State used by BLIINK for advertising personalisation and advertising measurement.","consent_burden":"required_strict","docs_url":"https://bliink.io/privacy-policy","note":"Creation and use depend on the enabled integration and its cookie/privacy settings."},
     "blis_*": {"company":"Blis","service":"Blis Location Data","category":"advertising","description":"Blis location intelligence platform cookie for geo-targeted advertising and footfall attribution","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://blis.com/privacy-policy/"},
