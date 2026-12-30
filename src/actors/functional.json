@@ -1,7 +1,7 @@
 {
   "category": "functional",
   "description": "Chat widgets, forms, payments, CMS features, support tools, loyalty programs, accessibility",
-  "stats": { "cookies": 12087, "domains": 2898, "companies": 5304 },
+  "stats": { "cookies": 12086, "domains": 2898, "companies": 5304 },
   "cookies": {
     "!Proxy!Gateway__VCAP_ID_META__": {"company":"SAP","service":"SAP Signavio","category":"functional","consent_burden":"minimal","description":"Maintains metadata for BTP gateway session affinity.","docs_url":"https://www.signavio.com/product-cookie/","lifetime":"Session"},
     "!Proxy!Gateway__VCAP_ID__": {"company":"SAP","service":"SAP Signavio","category":"functional","consent_burden":"minimal","description":"Keeps SAP Signavio requests on the same BTP gateway server.","docs_url":"https://www.signavio.com/product-cookie/","lifetime":"Session"},
@@ -2326,7 +2326,6 @@
     "Uufb": {"company":"JCS Spain Triple Net Beta SLU","service":"Cines L’Altet website","category":"functional","description":"Lets Cines L’Altet show the customer’s Facebook profile photo and tells the site that the customer signed in through Facebook.","consent_burden":"minimal","docs_url":"https://www.cinebic.com/politica-de-cookies/"},
     "Uulogged": {"company":"JCS Spain Triple Net Beta SLU","service":"Cines L’Altet website","category":"functional","description":"Supports communication with the customer and sign-in state during the website session.","consent_burden":"minimal","docs_url":"https://www.cinebic.com/politica-de-cookies/"},
     "Uunp": {"company":"JCS Spain Triple Net Beta SLU","service":"Cines L’Altet website","category":"functional","description":"Supports the sign-in form’s Save credentials option when the customer selects it.","consent_burden":"minimal","docs_url":"https://www.cinebic.com/politica-de-cookies/"},
-    "VAT": {"company":"ParkerSteel","service":"ParkerSteel catalogue","category":"functional","consent_burden":"minimal","description":"Remembers whether the visitor wants to see prices including or excluding VAT.","docs_url":"https://www.parkertools.co.uk/cookie-policy"},
     "VBCGeoToggle": {"company":"Vitale Barberis Canonico","service":"Vitale Barberis Canonico website","category":"functional","consent_burden":"minimal","docs_url":"https://vitalebarberiscanonico.fr/cookie-policy/","description":"Keeps the store and tailor locator focused on the visitor’s requested area."},
     "VBCTexFilterCollection": {"company":"Vitale Barberis Canonico","service":"Vitale Barberis Canonico website","category":"functional","consent_burden":"minimal","docs_url":"https://vitalebarberiscanonico.fr/cookie-policy/","description":"Remembers the selected fabric filters, such as colour and composition."},
     "VBCTexFilterSize": {"company":"Vitale Barberis Canonico","service":"Vitale Barberis Canonico website","category":"functional","consent_burden":"minimal","docs_url":"https://vitalebarberiscanonico.fr/cookie-policy/","description":"Remembers the chosen display size for fabric listings."},

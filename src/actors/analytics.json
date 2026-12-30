@@ -1,7 +1,7 @@
 {
   "category": "analytics",
   "description": "Usage measurement, audience insights, A/B testing, monitoring, CDP, attribution",
-  "stats": { "cookies": 3367, "domains": 2433, "companies": 2486 },
+  "stats": { "cookies": 3366, "domains": 2433, "companies": 2486 },
   "cookies": {
     "1f_uid": {"company":"SmartContact","service":"SmartContact Tracker","category":"analytics","consent_burden":"required","docs_url":"https://severstal.com/eng/cookies-policy/","description":"Stores the identifier of the customer whose website runs the SmartContact tracker."},
     "20mnUserDataLayer": {"company":"20 Minutes","service":"20 Minutes","category":"analytics","consent_burden":"required","docs_url":"https://www.20minutes.fr/gestion-cookies","description":"Stores data used to produce usage statistics."},
@@ -1259,7 +1259,6 @@
     "brossange_vid": {"company":"Brossange","service":"Brossange store A/B testing","category":"analytics","consent_burden":"required","description":"Keeps the same page variant for a returning visitor and counts each visitor once during an active A/B test.","docs_url":"https://brossange.com/policies/privacy-policy"},
     "brsAbMap": {"company":"Boursorama","service":"Boursorama websites","category":"analytics","consent_burden":"required","docs_url":"https://www.boursorama.com/aide/politique-cookies","description":"Supports A/B tests of competing Boursorama user flows and layouts."},
     "brsAbTest": {"company":"Boursorama","service":"Boursorama websites","category":"analytics","consent_burden":"required","docs_url":"https://www.boursorama.com/aide/politique-cookies","description":"Supports A/B tests of competing Boursorama user flows and layouts."},
-    "brw": {"company":"Airtable","service":"Airtable embedded forms","category":"analytics","consent_burden":"required","description":"Identifies the browser for error logging in the embedded Airtable integration.","docs_url":"https://onyxarena.com/cookies-policy"},
     "bs_vid": {"company":"Boulder Shack","service":"Boulder Shack climbing centre website analytics","category":"analytics","consent_burden":"required","description":"Distinguishes visitors for the climbing centre’s own visit counts.","docs_url":"https://www.bouldershack.co.uk/legal/cookies"},
     "bt_trk_*": {"company":"BT Group","service":"BT Tracking","category":"analytics","description":"BT Group tracking cookie for UK telecom service analytics and marketing attribution","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.bt.com/privacy-policy"},
     "bubbiCookie": {"company":"Bubbi","service":"Bubbi","category":"analytics","consent_burden":"required","description":"Maintains a visitor session for website measurement.","docs_url":"https://www.revolutionrace.fr/politique-de-cookies"},
