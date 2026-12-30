@@ -1,7 +1,7 @@
 {
   "category": "fingerprinting",
   "description": "Browser fingerprinting, device identification, cross-device tracking",
-  "stats": { "cookies": 68, "domains": 152, "companies": 99 },
+  "stats": { "cookies": 69, "domains": 152, "companies": 100 },
   "cookies": {
     "DotmetricsDomainFPH": {"company":"Fistnet d.o.o.","service":"DotMetrics audience measurement","category":"fingerprinting","consent_burden":"required","docs_url":"https://iris.ipsos.com/site-centric-privacy/","description":"Identifies a device using a hash for the DotMetrics audience measurement service."},
     "DotmetricsDomainFPHStress": {"company":"Fistnet d.o.o.","service":"DotMetrics audience measurement","category":"fingerprinting","consent_burden":"required","docs_url":"https://iris.ipsos.com/site-centric-privacy/","description":"Testing-environment counterpart of the DotMetrics cookie that identifies a device using a hash."},
@@ -66,6 +66,7 @@
     "uid": {"company":"Adform","service":"Adform Cross-Device","category":"fingerprinting","description":"Adform cross-device identifier cookie for linking multiple devices to a single advertising profile","consent_burden":"required_strict","lifetime":"2 months","docs_url":"https://site.adform.com/privacy-center/"},
     "uid2_*": {"company":"The Trade Desk","service":"UID 2.0 (Unified ID)","category":"fingerprinting","description":"UID 2.0 encrypted email-based identifier for post-cookie cross-site ad tracking — converts email addresses into persistent advertising IDs","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.thetradedesk.com/general/privacy"},
     "utiq_*": {"company":"Utiq","service":"Utiq Telco Consent ID","category":"fingerprinting","description":"Utiq European telco consent cookie using network-level identity for authenticated advertising","consent_burden":"required_strict","pattern":true,"lifetime":"90 days","docs_url":"https://utiq.com/privacy/"},
+    "vesty_fp": {"company":"Vesty","service":"Vesty second-hand marketplace","category":"fingerprinting","consent_burden":"contested","description":"Stores a fingerprint derived from device characteristics to detect whether a device associated with an account banned for fraud returns.","docs_url":"https://vesty-shop.com/cookies"},
     "wallet_connected_*": {"company":"Various DApps","service":"Web3 Wallet Detection","category":"fingerprinting","description":"Web3 dApp cookie recording connected wallet addresses for persistent user identification across sessions","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://ethereum.org/en/privacy-policy/"},
     "web3_session_*": {"company":"Various DApps","service":"Web3 Session Fingerprint","category":"fingerprinting","description":"Web3 application session cookie linking wallet signatures to browser fingerprint for identity persistence","consent_burden":"required_strict","pattern":true,"lifetime":"session","docs_url":"https://ethereum.org/en/privacy-policy/"},
     "wt_feid": {"company":"Mapp","service":"Mapp Intelligence","category":"fingerprinting","consent_burden":"required","docs_url":"https://docs.mapp.com/docs/which-cookies-are-set-by-mapp-intelligence","description":"Legacy Mapp pixel cookie listed for hashed fingerprint-based session recognition."},
