@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 2125, "domains": 2433, "companies": 1859 },
+  "stats": { "cookies": 2126, "domains": 2433, "companies": 1860 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1108,6 +1108,7 @@
     "ggus_*": {"company":"GumGum","service":"GumGum Contextual Ads","category":"advertising","description":"GumGum user session cookie for contextual advertising and in-image ad placement optimization","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://gumgum.com/privacy-policy"},
     "gid": {"company":"Equativ.com","service":"Smartadserver","category":"advertising","consent_burden":"required_strict","description":"Global unique ID cross domains associated with an end-user","lifetime":"13 months","docs_url":"https://equativ.com/end-users-privacy-policy/"},
     "gig_bootstrap_": {"company":"SAP","service":"SAP","category":"advertising","consent_burden":"required_strict","description":"If declined, user may be intermittently logged out.","lifetime":"12 months","docs_url":"https://www.sap.com/privacy","pattern":true},
+    "gigz-tracking-distinctid": {"company":"Gigz","service":"Gigz advertising on Weeztix","category":"advertising","consent_burden":"required","description":"Tracks browsing on Weeztix to enable personalized advertising.","docs_url":"https://weeztix.com/be/privacybeleid"},
     "givenchy_tracking_*": {"company":"LVMH","service":"Givenchy Web Tracking","category":"advertising","description":"Givenchy luxury brand retargeting pixel for product interest and boutique engagement","consent_burden":"required","pattern":true,"lifetime":"30 days","docs_url":"https://www.givenchy.com/privacy-policy"},
     "glami_hcl": {"company":"Inspigroup","service":"GLAMI","category":"advertising","description":"GLAMI cookie declared for ad selection.","consent_burden":"required","docs_url":"https://www.glami.cz/info/privacy/"},
     "glimpse_*": {"company":"Glimpse Protocol","service":"Glimpse Privacy Ads","category":"advertising","description":"Glimpse Protocol privacy-first advertising cookie using zero-knowledge proofs for targeting","consent_burden":"contested","pattern":true,"lifetime":"1 year","docs_url":"https://glimpseprotocol.io/privacy-policy/"},
