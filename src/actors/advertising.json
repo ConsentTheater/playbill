@@ -1,7 +1,7 @@
 {
   "category": "advertising",
   "description": "Ad targeting, retargeting, DSPs, SSPs, ad exchanges, conversion tracking, programmatic advertising",
-  "stats": { "cookies": 2131, "domains": 2433, "companies": 1864 },
+  "stats": { "cookies": 2132, "domains": 2433, "companies": 1865 },
   "cookies": {
     "1P_JAR": {"company":"Google","service":"Google","category":"advertising","description":"Gathers site statistics and tracks conversion rates for Google advertising campaigns","consent_burden":"required_strict","lifetime":"30 days","docs_url":"https://policies.google.com/technologies/cookies"},
     "1p-data-v*": {"company":"Gravito","service":"Gravito","category":"advertising","description":"Gravito cookie declared for advertising selection and delivery.","consent_burden":"required","docs_url":"https://www.gravito.net/privacy-notice/","pattern":true},
@@ -1550,6 +1550,7 @@
     "odin_tt": {"company":"TikTok","service":"TikTok Ads","category":"advertising","consent_burden":"required","docs_url":"https://www.nhm.ac.uk/about-us/cookies-on-the-museums-website.html","description":"Collects data for TikTok targeted advertising."},
     "odn_id": {"company":"Otto Group","service":"OTTO Advertising","category":"advertising","description":"OTTO Advertising cookie declared for personalized advertising and audience profiles.","consent_burden":"required_strict","docs_url":"https://www.otto.de/service/datenschutz/"},
     "ohraautobanner": {"company":"OHRA","service":"OHRA website","category":"advertising","consent_burden":"required","docs_url":"https://www.ohra.nl/binaries/content/assets/cookies/cookieoverzicht.pdf","description":"Supports retargeting banners using information from the car insurance application flow."},
+    "oi_popup_seen": {"company":"adn Media","service":"O Influente","category":"advertising","consent_burden":"required","description":"Records that the reader has seen an advertising pop-up so it is not shown again before the site’s configured interval.","docs_url":"https://oinfluente.pt/legal/politica-de-cookies"},
     "om-bidder": {"company":"OpenX","service":"OpenX Bidder","category":"advertising","consent_burden":"required","description":"Supports real-time ad auctions through OpenX Bidder.","docs_url":"https://corporativorcnradio.com/wp-content/uploads/2025/10/Anexo-1-Poli%CC%81ticas-de-cookies-y-datos-de-navegacio%CC%81n.pdf"},
     "omni_*": {"company":"Omnicom","service":"Omni Marketing Platform","category":"advertising","description":"Omnicom Omni people-based marketing platform cookie for cross-channel audience targeting","consent_burden":"required_strict","pattern":true,"lifetime":"1 year","docs_url":"https://www.omnicomgroup.com/privacy-policy/"},
     "omnisend_*": {"company":"Omnisend","service":"Omnisend Marketing Automation","category":"advertising","description":"Omnisend email and SMS marketing automation cookie for contact identification and campaign tracking","consent_burden":"required","pattern":true,"lifetime":"1 year","docs_url":"https://www.omnisend.com/privacy-policy/"},
