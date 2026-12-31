@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- The full catalogue adds 15,743 cookie signatures and 2,089 exact domains
+  without removing any existing entries.
+
+### Changed
+
+- The `mini` tier's top-company ranking changed. Compared with the previous
+  catalogue, 176 cookie signatures and 24 domain keys are no longer in `mini`,
+  including Yahoo's `A1` cookie and `advertising.com`. All of those entries
+  remain available in `full`. Use `full` if you rely on those matches.
+
 ## [0.12.0] - 2026-12-14
 
 ### Highlights
